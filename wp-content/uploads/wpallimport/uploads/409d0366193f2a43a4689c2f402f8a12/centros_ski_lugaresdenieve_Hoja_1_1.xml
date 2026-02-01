@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+	<node>
+		<post_title><![CDATA[Baqueira Beret]]></post_title>
+		<station_slug><![CDATA[baqueira_beret]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Sierra Nevada]]></post_title>
+		<station_slug><![CDATA[sierra_nevada]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[La Molina]]></post_title>
+		<station_slug><![CDATA[la_molina]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Grandvalira]]></post_title>
+		<station_slug><![CDATA[grandvalira]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Cerler]]></post_title>
+		<station_slug><![CDATA[cerler]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Formigal Panticosa]]></post_title>
+		<station_slug><![CDATA[formigal_panticosa]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Boí Taüll]]></post_title>
+		<station_slug><![CDATA[boi_taull]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Astún]]></post_title>
+		<station_slug><![CDATA[astun]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Candanchú]]></post_title>
+		<station_slug><![CDATA[candanchu]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Valdesquí]]></post_title>
+		<station_slug><![CDATA[valdesqui]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Port del Comte]]></post_title>
+		<station_slug><![CDATA[port_del_comte]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Masella]]></post_title>
+		<station_slug><![CDATA[masella]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Espot Esquí]]></post_title>
+		<station_slug><![CDATA[espot_esqui]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Vallter 2000]]></post_title>
+		<station_slug><![CDATA[vallter_2000]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Panticosa]]></post_title>
+		<station_slug><![CDATA[panticosa]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Leitariegos]]></post_title>
+		<station_slug><![CDATA[leitariegos]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Manzaneda]]></post_title>
+		<station_slug><![CDATA[manzaneda]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Fuentes de Invierno]]></post_title>
+		<station_slug><![CDATA[fuentes_de_invierno]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Alto Campoo]]></post_title>
+		<station_slug><![CDATA[alto_campoo]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Valdezcaray]]></post_title>
+		<station_slug><![CDATA[valdezcaray]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[La Covatilla]]></post_title>
+		<station_slug><![CDATA[la_covatilla]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Sierra de Béjar]]></post_title>
+		<station_slug><![CDATA[sierra_de_bejar]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Port Ainé]]></post_title>
+		<station_slug><![CDATA[port_aine]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Aramón Javalambre]]></post_title>
+		<station_slug><![CDATA[aramon_javalambre]]></station_slug>
+	</node>
+	<node>
+		<post_title><![CDATA[Aramón Valdelinares]]></post_title>
+		<station_slug><![CDATA[aramon_valdelinares]]></station_slug>
+	</node>
+</data>

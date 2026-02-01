@@ -1,0 +1,91 @@
+
+Started Import Process
+# System Details: 
+Debug Mode 		: Desactivado
+Operating System 	: Linux
+Software 		: LiteSpeed
+MySQL version 		: 11.8.3
+XML Reader 		: Sí
+PHP Version 		: 8.3.27
+PHP Max Input Vars 	: 5000
+PHP Max Post Size 	: 256M
+PHP Extension GD 	: Sí
+PHP Max Execution Time 	: 300
+Max Upload Size 	: 256 MB
+Memory Limit 		: El límite de memoria actual es 40M. Recomendamos ajustar la memoria a por lo menos 64M.
+Timezone 		: 0
+
+-----
+
+Importing Started! - 18:44:25 UTC
+---
+
+WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+
+---
+
+Started Import Process
+# System Details: 
+Debug Mode 		: Desactivado
+Operating System 	: Linux
+Software 		: LiteSpeed
+MySQL version 		: 11.8.3
+XML Reader 		: Sí
+PHP Version 		: 8.3.27
+PHP Max Input Vars 	: 5000
+PHP Max Post Size 	: 256M
+PHP Extension GD 	: Sí
+PHP Max Execution Time 	: 300
+Max Upload Size 	: 256 MB
+Memory Limit 		: El límite de memoria actual es 40M. Recomendamos ajustar la memoria a por lo menos 64M.
+Timezone 		: 0
+
+-----
+
+Importing Started! - 18:44:41 UTC
+---
+
+WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+
+---
+
+There was an error on website: Uncaught Error
+Error: Class "WPForms\Tasks\Actions\EntryEmailsTask" not found in /home/u537908750/domains/vientofresco.freshdesign.es/public_html/wp-content/plugins/wpforms-lite/src/Tasks/Tasks.php:103
+Stack trace:
+#0 /home/u537908750/domains/vientofresco.freshdesign.es/public_html/wp-content/plugins/wpforms-lite/src/Tasks/Tasks.php(78): WPForms\Tasks\Tasks->hooks()
+#1 /home/u537908750/domains/vientofresco.freshdesign.es/public_html/wp-content/plugins/wpforms-lite/src/WPForms.php(429): WPForms\Tasks\Tasks->init()
+#2 /home/u537908750/domains/vientofresco.freshdesign.es/public_html/wp-includes/class-wp-hook.php(341): WPForms\WPForms->WPForms\{closure}()
+#3 /home/u537908750/domains/vientofresco.freshdesign.es/public_html/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters()
+#4 /home/u537908750/domains/vientofresco.freshdesign.es/public_html/wp-includes/plugin.php(522): WP_Hook->do_action()
+#5 /home/u537908750/domains/vientofresco.freshdesign.es/public_html/wp-settings.php(742): do_action()
+#6 /home/u537908750/domains/vientofresco.freshdesign.es/public_html/wp-config.php(107): require_once('/home/u53790875...')
+#7 /home/u537908750/domains/vientofresco.freshdesign.es/public_html/wp-load.php(50): require_once('/home/u53790875...')
+#8 /home/u537908750/domains/vientofresco.freshdesign.es/public_html/wp-admin/admin-ajax.php(22): require_once('/home/u53790875...')
+#9 {main}
+Started Import Process
+# System Details: 
+Debug Mode 		: Desactivado
+Operating System 	: Linux
+Software 		: LiteSpeed
+MySQL version 		: 11.8.3
+XML Reader 		: Sí
+PHP Version 		: 8.3.27
+PHP Max Input Vars 	: 5000
+PHP Max Post Size 	: 256M
+PHP Extension GD 	: Sí
+PHP Max Execution Time 	: 300
+Max Upload Size 	: 256 MB
+Memory Limit 		: El límite de memoria actual es 40M. Recomendamos ajustar la memoria a por lo menos 64M.
+Timezone 		: 0
+
+-----
+
+Importing Started! - 18:45:02 UTC
+---
+
+WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+https://wpastra.com/docs/?p=1314&utm_source=demo-import-panel&utm_campaign=import-error&utm_medium=wp-dashboard
+
+---

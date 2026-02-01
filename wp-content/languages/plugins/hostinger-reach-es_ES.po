@@ -1,0 +1,525 @@
+# Translation of Plugins - Hostinger Reach &#8211; AI-Powered Email Marketing for WordPress - Stable (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - Hostinger Reach &#8211; AI-Powered Email Marketing for WordPress - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-11-25 00:07:45+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - Hostinger Reach &#8211; AI-Powered Email Marketing for WordPress - Stable (latest release)\n"
+
+#: src/Integrations/WSForms/WSFormsIntegration.php:22
+msgid "WS Form"
+msgstr "WS Form"
+
+#: src/Integrations/SureForms/SureFormsIntegration.php:33
+msgid "Sure Forms"
+msgstr "Sure Forms"
+
+#: src/Integrations/NinjaForms/NinjaFormsIntegration.php:30
+msgid "Ninja Forms"
+msgstr "Ninja Forms"
+
+#: src/Integrations/Forminator/ForminatorIntegration.php:32
+msgid "Forminator"
+msgstr "Forminator"
+
+#: src/Setup/Assets.php:102 src/Setup/Assets.php:104
+msgid "Connect WooCommerce"
+msgstr "Conecta con WooCommerce"
+
+#: src/Setup/Assets.php:159
+msgid "Store events are tracked successfully. Automations for WooCommerce in your Reach account are coming soon — stay tuned!"
+msgstr "Los eventos de la tienda se rastrean correctamente. Las automatizaciones para WooCommerce en tu cuenta Reach llegarán pronto - ¡estate atento!"
+
+#: src/Setup/Assets.php:103
+msgid "Add an online store to your site, sell products or services, and connect subscriber tools automatically.."
+msgstr "Añade una tienda online a tu sitio, vende productos o servicios y conecta herramientas de suscriptores automáticamente..."
+
+#: src/Setup/Assets.php:101
+msgid "E-Commerce"
+msgstr "Comercio electrónico"
+
+#: src/Setup/Assets.php:100
+msgid "Integrations"
+msgstr "Integraciones"
+
+#: src/Integrations/WooCommerce/WooCommerceIntegration.php:118
+msgid "Automation - Abandoned Carts"
+msgstr "Automatización - Carritos abandonados"
+
+#: src/Integrations/WooCommerce/WooCommerceIntegration.php:117
+msgid "Automation -  Purchases"
+msgstr "Automatización - Compras"
+
+#: src/Admin/Notices/ConnectionNotice.php:107
+msgid "Learn more"
+msgstr "Más información"
+
+#: src/Admin/Notices/ConnectionNotice.php:100
+msgid "Connect your Hostinger Reach account to start sending newsletters and managing subscribers. With Hostinger Reach, it's easy to grow your audience in just one click."
+msgstr "Conecta tu cuenta Hostinger Reach para empezar a enviar boletines y gestionar suscriptores. Con Hostinger Reach, es fácil hacer crecer tu audiencia con un solo clic."
+
+#: src/Admin/Notices/ConnectionNotice.php:99
+msgid "Connect Hostinger Reach to start Email Marketing"
+msgstr "Conecta Hostinger Reach para iniciar el marketing por correo electrónico"
+
+#: src/Admin/Notices/ConnectionNotice.php:92
+msgid "Hostinger Reach logo"
+msgstr "Logotipo de Hostinger Reach"
+
+#: src/Admin/Notices/ConnectionNotice.php:73
+msgid "Could not generate auth URL"
+msgstr "No se ha podido generar la URL de autenticación"
+
+#: templates/optin-checkbox.php:28
+msgid "Subscribe to our Newsletter"
+msgstr "Suscríbete a nuestro boletín de noticias"
+
+#: src/Integrations/WooCommerce/WooCommerceIntegration.php:186
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: src/Integrations/WooCommerce/WooCommerceIntegration.php:72
+msgid "Subscribe to our newsletter"
+msgstr "Suscríbete a nuestro boletín"
+
+#: src/Integrations/Integration.php:163
+msgid "This form has not an email field. Create an email field in the form to allow it to be synced with Reach"
+msgstr "Este formulario no tiene un campo de correo electrónico. Crea un campo de correo electrónico en el formulario para que se pueda sincronizar con Reach"
+
+#: src/Integrations/Elementor/ElementorIntegration.php:88
+#: src/Setup/Assets.php:143
+msgid "Elementor"
+msgstr "Elementor"
+
+#: src/Integrations/Elementor/SubscriptionFormElementorWidget.php:80
+msgid "Show Surname"
+msgstr "Mostrar apellido"
+
+#: src/Integrations/Elementor/SubscriptionFormElementorWidget.php:71
+#: src/Integrations/Elementor/SubscriptionFormElementorWidget.php:83
+msgid "No"
+msgstr "No"
+
+#: src/Integrations/Elementor/SubscriptionFormElementorWidget.php:70
+#: src/Integrations/Elementor/SubscriptionFormElementorWidget.php:82
+msgid "Yes"
+msgstr "Sí"
+
+#: src/Integrations/Elementor/SubscriptionFormElementorWidget.php:68
+msgid "Show Name"
+msgstr "Mostrar el nombre"
+
+#: src/Integrations/Elementor/SubscriptionFormElementorWidget.php:50
+msgid "Form"
+msgstr "Formulario"
+
+#: src/Admin/Surveys/SatisfactionSurvey.php:26
+msgid "Any ideas or feedback to help us improve Hostinger Reach?"
+msgstr "¿Alguna idea o comentario que nos ayude a mejorar Hostinger Reach?"
+
+#: src/Admin/Surveys/SatisfactionSurvey.php:22
+msgid "How would you rate your experience with Hostinger Reach so far?"
+msgstr "¿Cómo calificarías tu experiencia con Hostinger Reach hasta ahora?"
+
+#: frontend/blocks/subscription-block/block.json
+msgctxt "block description"
+msgid "Subscription form for Hostinger Reach"
+msgstr "Formulario de suscripción a Hostinger Reach"
+
+#: frontend/blocks/subscription-block/block.json
+msgctxt "block title"
+msgid "Reach Subscription Form"
+msgstr "Formulario de suscripción a Reach"
+
+#: src/Integrations/Elementor/SubscriptionFormElementorWidget.php:58
+#: frontend/blocks/subscription-block/src/edit.js:106
+#: frontend/dist/blocks/subscription.js:1
+#: frontend/dist/blocks/subscription.js:277
+msgid "Form ID"
+msgstr "ID del formulario"
+
+#: src/Admin/Notices/ConnectionNotice.php:104 src/Setup/Assets.php:158
+msgid "Connect"
+msgstr "Conectar"
+
+#: src/Setup/Assets.php:157
+msgid "Disconnect"
+msgstr "Desconectar"
+
+#: src/Setup/Assets.php:156
+msgid "Install and connect"
+msgstr "Instalar y conectar"
+
+#: src/Setup/Assets.php:155
+msgid "Installed plugins"
+msgstr "Plugins instalados"
+
+#: src/Setup/Assets.php:154
+msgid "View supported plugins"
+msgstr "Ver los plugins compatibles"
+
+#: src/Setup/Assets.php:153
+msgid "Create form"
+msgstr "Crear formulario"
+
+#: src/Setup/Assets.php:152
+msgid "New contact form"
+msgstr "Nuevo formulario de contacto"
+
+#: src/Setup/Assets.php:151
+msgid "Make sure the people you contact expect your emails and are okay with receiving them."
+msgstr "Asegúrate de que las personas a las que contactas esperan tus correos electrónicos y están de acuerdo en recibirlos."
+
+#: src/Setup/Assets.php:149
+msgid "Plugin disconnected successfully"
+msgstr "Plugin desconectado correctamente"
+
+#: src/Setup/Assets.php:148
+msgid "Plugin connected successfully"
+msgstr "Plugin conectado correctamente"
+
+#: src/Setup/Assets.php:147
+msgid "(no title)"
+msgstr "(sin título)"
+
+#: src/Setup/Assets.php:146
+msgid "No forms found for this integration."
+msgstr "No se han encontrado formularios para esta integración."
+
+#: src/Setup/Assets.php:145
+msgid "Collapse {pluginName} details"
+msgstr "Plegar los detalles de {pluginName}"
+
+#: src/Setup/Assets.php:144
+msgid "Expand {pluginName} details"
+msgstr "Ampliar detalles de {pluginName}"
+
+#: src/Setup/Assets.php:138
+msgid "Disconnect plugin"
+msgstr "Desconectar plugin"
+
+#: src/Setup/Assets.php:137
+msgid "Go to plugin"
+msgstr "Ir al plugin"
+
+#: src/Setup/Assets.php:136
+msgid "Edit form"
+msgstr "Editar formulario"
+
+#: src/Setup/Assets.php:135
+msgid "View form"
+msgstr "Ver formulario"
+
+#: src/Setup/Assets.php:134
+msgid "Inactive"
+msgstr "Inactivo"
+
+#: src/Setup/Assets.php:133 src/Setup/Assets.php:150
+msgid "Active"
+msgstr "Activo"
+
+#: src/Setup/Assets.php:132
+msgid "Status"
+msgstr "Estado"
+
+#: src/Setup/Assets.php:131
+msgid "Entries"
+msgstr "Entradas"
+
+#: src/Setup/Assets.php:130
+msgid "Plugin"
+msgstr "Plugin"
+
+#: src/Setup/Assets.php:129
+msgid "Disconnect "
+msgstr "Desconectar "
+
+#: src/Setup/Assets.php:128
+msgid "Cancel "
+msgstr "Cancelar "
+
+#: src/Setup/Assets.php:127
+msgid "Disconnecting will stop new contacts from being collected. You can reconnect or use a different form anytime."
+msgstr "Desconectar detendrá la recopilación de nuevos contactos. Puedes reconectar o usar un formulario diferente en cualquier momento."
+
+#: src/Setup/Assets.php:126
+msgid "Disconnect plugin?"
+msgstr "¿Desconectar plugin?"
+
+#: src/Setup/Assets.php:124
+msgid "Select page"
+msgstr "Seleccionar página"
+
+#: src/Setup/Assets.php:123
+msgid "Click-to-open rate tells you what percent of opens resulted in a click too. A good CTOR is 6-17%, depending on your industry."
+msgstr "La tasa de clics sobre aperturas te dice qué porcentaje de las aperturas resultaron en un clic también. Un buen CTOR está entre el 6% y el 17%, dependiendo de tu sector."
+
+#: src/Setup/Assets.php:122
+msgid "usage statistics"
+msgstr "estadísticas de uso"
+
+#: src/Setup/Assets.php:121
+msgid "Background image for"
+msgstr "Imagen de fondo para"
+
+#: src/Setup/Assets.php:120
+msgid "Banner background image for"
+msgstr "Imagen de fondo del banner para"
+
+#: src/Setup/Assets.php:119
+msgid "opens in new tab"
+msgstr "se abre en una nueva pestaña"
+
+#: src/Setup/Assets.php:118
+msgid "Reach offers a <b>free plan</b> for one year– perfect for getting started. Paid plans are based on how many unique contacts you aim to reach and how many emails you send monthly. As your audience grows, you can upgrade to a plan that fits your needs. Reach does not limit your contact list, so you don't need to worry about lost data and can consistently grow your audience."
+msgstr "Reach ofrece un <b>plan gratuito</b> durante un año, ¡perfecto para empezar! Los planes de pago se basan en cuántos contactos únicos quieres alcanzar y cuántos correos electrónicos envías al mes. A medida que tu audiencia crece, puedes actualizar a un plan que se ajuste a tus necesidades. Reach no limita tu lista de contactos, así que no tienes que preocuparte por perder datos y puedes hacer crecer tu audiencia de manera constante."
+
+#: src/Setup/Assets.php:117
+msgid "How much does it cost to use Hostinger Reach?"
+msgstr "¿Cuánto cuesta usar Hostinger Reach?"
+
+#: src/Setup/Assets.php:116
+msgid "Hostinger Reach is built for simplicity, speed, and results – no design or marketing experience needed. Unlike most email tools, at the core of Reach is its AI-powered template creator. Whether it is a product launch, special offer, or newsletter update, it instantly crafts a professional, mobile-friendly email. It not only writes the content for you; it also suggests the best layout for your message and saves your style settings so you're never starting from scratch.<br><br>Every template is customizable, so your emails reflect your brand's look, feel, and voice. And because the templates are built using proven best practices, they're optimized for readability, accessibility, and reader engagement."
+msgstr "Hostinger Reach está diseñado para la simplicidad, la velocidad y los resultados: no necesitas experiencia en diseño o marketing. A diferencia de la mayoría de las herramientas de correo electrónico, en el núcleo de Reach está su creador de plantillas impulsado por IA. Ya sea un lanzamiento de producto, una oferta especial o una actualización de boletín, crea al instante un correo electrónico profesional y adaptado a móviles. No solo escribe el contenido por ti; también sugiere la mejor disposición para tu mensaje y guarda tus ajustes de estilo, así que nunca empiezas desde cero.<br><br>Cada plantilla es personalizable, así que tus correos reflejan la apariencia, el estilo y la voz de tu marca. Y como las plantillas están construidas utilizando prácticas comprobadas, están optimizadas para la legibilidad, la accesibilidad y la participación del lector."
+
+#: src/Setup/Assets.php:115
+msgid "How is Hostinger Reach different from other email marketing apps?"
+msgstr "¿En qué se diferencia Hostinger Reach de otras aplicaciones de marketing por correo electrónico?"
+
+#: src/Setup/Assets.php:114
+msgid "Hostinger Reach is an AI-powered email marketing tool for small businesses and creators. It supports your entire email marketing journey—from building contact lists to sending campaigns and tracking results."
+msgstr "Hostinger Reach es una herramienta de marketing por correo electrónico impulsada por IA para pequeñas empresas y creadores. Da soporte a todo tu viaje de marketing por correo electrónico, desde la creación de listas de contactos hasta el envío de campañas y el seguimiento de resultados."
+
+#: src/Setup/Assets.php:113
+msgid "What is Hostinger Reach email marketing service?"
+msgstr "¿Qué es el servicio de marketing por correo electrónico de Hostinger Reach?"
+
+#: src/Setup/Assets.php:112
+msgid "FAQ"
+msgstr "FAQ"
+
+#: src/Setup/Assets.php:111
+msgid "No pages available. Create a new page to get started."
+msgstr "No hay páginas disponibles. Crea una nueva página para empezar."
+
+#: src/Setup/Assets.php:110
+msgid "New page"
+msgstr "Nueva página"
+
+#: src/Setup/Assets.php:108 src/Setup/Assets.php:109 src/Setup/Assets.php:125
+#: src/Setup/Assets.php:139
+msgid "Add form"
+msgstr "Añadir formulario"
+
+#: src/Setup/Assets.php:107
+msgid "Choose how you'd like to manage forms on your website. Create a new form with Hostinger Reach or connect a third-party plugin."
+msgstr "Elige cómo te gustaría gestionar los formularios en tu sitio web. Crea un nuevo formulario con Hostinger Reach o conecta un plugin de terceros."
+
+#: src/Setup/Assets.php:106
+msgid "Start collecting form submissions"
+msgstr "Empieza a recoger envíos de formularios"
+
+#: src/Setup/Assets.php:105
+msgid "Forms"
+msgstr "Formularios"
+
+#: src/Setup/Assets.php:99 frontend/blocks/subscription-block/src/edit.js:102
+#: frontend/dist/blocks/subscription.js:1
+#: frontend/dist/blocks/subscription.js:273
+msgid "Settings"
+msgstr "Ajustes"
+
+#: src/Setup/Assets.php:98
+msgid "Create template"
+msgstr "Crear plantilla"
+
+#: src/Setup/Assets.php:97
+msgid "Create campaign"
+msgstr "Crear campaña"
+
+#: src/Setup/Assets.php:96
+msgid "Total subscribers"
+msgstr "Total de suscriptores"
+
+#: src/Setup/Assets.php:95
+msgid "Unsubscribes"
+msgstr "Cancelar suscripción"
+
+#: src/Setup/Assets.php:94
+msgid "New subscribers"
+msgstr "Nuevos suscriptores"
+
+#: src/Setup/Assets.php:93
+msgid "Subscribers"
+msgstr "Suscriptores"
+
+#: src/Setup/Assets.php:92
+msgid "Average CTOR"
+msgstr "CTOR medio"
+
+#: src/Setup/Assets.php:90
+msgid "Campaigns"
+msgstr "Campañas"
+
+#: src/Setup/Assets.php:89
+msgid "Remaining"
+msgstr "Restante"
+
+#: src/Setup/Assets.php:88 src/Setup/Assets.php:91
+msgid "Sent"
+msgstr "Enviado"
+
+#: src/Setup/Assets.php:87
+msgid "Emails"
+msgstr "Correos electrónicos"
+
+#: src/Setup/Assets.php:86
+msgid "Upgrade"
+msgstr "Mejorar"
+
+#: src/Setup/Assets.php:85
+msgid "Your plan"
+msgstr "Tu plan"
+
+#: src/Setup/Assets.php:84
+msgid "This month"
+msgstr "Este mes"
+
+#: src/Setup/Assets.php:83
+msgid "Email marketing illustration featuring envelopes and communication icons"
+msgstr "Ilustración de marketing por correo electrónico con sobres e íconos de comunicación"
+
+#: src/Setup/Assets.php:82
+msgid "Email marketing background with gradient design"
+msgstr "Fondo de marketing por correo electrónico con diseño degradado"
+
+#: src/Setup/Assets.php:80
+#: frontend/blocks/subscription-block/src/Components/Dialog.js:42
+#: frontend/dist/blocks/subscription.js:1
+#: frontend/dist/blocks/subscription.js:131
+msgid "Go to Reach"
+msgstr "Ir a Reach"
+
+#: src/Setup/Assets.php:79
+msgid "Connect site"
+msgstr "Conectar sitio"
+
+#: src/Setup/Assets.php:78
+msgid "Manage"
+msgstr "Gestionar"
+
+#: src/Setup/Assets.php:77
+msgid "Disconnect it to link this site instead."
+msgstr "Desconéctalo para enlazar este sitio en su lugar."
+
+#: src/Setup/Assets.php:76
+msgid "Reach is already connected to another site."
+msgstr "Reach ya está conectado a otro sitio."
+
+#: src/Setup/Assets.php:75
+msgid "Create email campaigns using AI-crafted templates that match your style. Instantly sync with your WordPress site and connect with your audience easily."
+msgstr "Crea campañas de correo electrónico usando plantillas diseñadas por IA que se adapten a tu estilo. Sincroniza al instante con tu sitio de WordPress y conéctate con tu audiencia fácilmente."
+
+#: src/Setup/Assets.php:74
+msgid "Welcome to Reach"
+msgstr "Te damos la bienvenida a Reach"
+
+#: src/Setup/Assets.php:73
+msgid "Something went wrong"
+msgstr "Algo salió mal"
+
+#. translators: %s - form id.
+#: src/Integrations/WPFormsLite/WpFormsLiteIntegration.php:63
+#: src/Integrations/WpFormsLiteIntegration.php:43
+msgid "WP Forms Lite %s"
+msgstr "WP Forms Lite %s"
+
+#: src/Integrations/WPFormsLite/WpFormsLiteIntegration.php:29
+#: src/Integrations/WpFormsLiteIntegration.php:94 src/Setup/Assets.php:142
+msgid "WP Forms Lite"
+msgstr "WP Forms Lite"
+
+#: src/Integrations/ContactForm7/ContactForm7Integration.php:91
+#: src/Integrations/ContactForm7Integration.php:108 src/Setup/Assets.php:141
+msgid "Contact Form 7"
+msgstr "Contact Form 7"
+
+#: src/Blocks/SubscriptionFormBlock.php:97
+#: src/Integrations/Elementor/SubscriptionFormElementorWidget.php:130
+msgid "Subscribe"
+msgstr "Suscribirse"
+
+#: src/Blocks/SubscriptionFormBlock.php:89
+#: src/Integrations/Elementor/SubscriptionFormElementorWidget.php:122
+msgid "Surname"
+msgstr "Apellido"
+
+#: src/Blocks/SubscriptionFormBlock.php:81
+#: src/Integrations/Elementor/SubscriptionFormElementorWidget.php:114
+msgid "Name"
+msgstr "Nombre"
+
+#: src/Blocks/SubscriptionFormBlock.php:73
+#: src/Integrations/Elementor/SubscriptionFormElementorWidget.php:106
+msgid "Email"
+msgstr "Correo electrónico"
+
+#: src/Blocks/SubscriptionFormBlock.php:21
+msgid "Something went wrong. Please try again."
+msgstr "Algo ha ido mal. Inténtalo de nuevo."
+
+#: src/Blocks/SubscriptionFormBlock.php:20
+msgid "Thanks for subscribing."
+msgstr "Gracias por suscribirte."
+
+#: src/Admin/Menus.php:20 src/Admin/Menus.php:21 src/Admin/Menus.php:34
+msgid "Email Marketing"
+msgstr "Marketing por correo electrónico"
+
+#. translators: %s: PHP version
+#: hostinger-reach.php:58
+msgid "You are running <b>%s</b> PHP version."
+msgstr "Estás ejecutando la versión <b>%s</b> de PHP."
+
+#. translators: %s: PHP version
+#: hostinger-reach.php:54
+msgid "Hostinger Reach requires minimum PHP version of <b>%s</b>. "
+msgstr "Hostinger Reach requiere una versión mínima PHP de <b>%s</b>. "
+
+#: hostinger-reach.php:52
+msgid "Attention:"
+msgstr "Atención:"
+
+#. Author URI of the plugin
+#: hostinger-reach.php
+msgid "https://www.hostinger.com/email-marketing"
+msgstr "https://www.hostinger.com/email-marketing"
+
+#. Author of the plugin
+#: hostinger-reach.php
+msgid "Hostinger"
+msgstr "Hostinger"
+
+#. Description of the plugin
+#: hostinger-reach.php
+msgid "Integrate your WordPress site with Hostinger Reach."
+msgstr "Integra tu sitio WordPress con Hostinger Reach."
+
+#. Plugin URI of the plugin
+#: hostinger-reach.php
+msgid "https://hostinger.com"
+msgstr "https://hostinger.com"
+
+#. Plugin Name of the plugin
+#: hostinger-reach.php
+#: src/Integrations/Elementor/SubscriptionFormElementorWidget.php:20
+#: src/Integrations/Reach/ReachFormIntegration.php:71
+#: src/Integrations/ReachFormIntegration.php:65 src/Setup/Assets.php:81
+#: src/Setup/Assets.php:140
+msgid "Hostinger Reach"
+msgstr "Hostinger Reach"

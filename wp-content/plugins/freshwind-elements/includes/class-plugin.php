@@ -1,0 +1,67 @@
+<?php
+if ( ! defined( 'ABSPATH' ) ) exit;
+
+final class FW_Elements_Plugin {
+
+	private static $instance = null;
+
+	/** @var FW_Elements_DB */
+	public $db;
+
+	private function __construct() {
+		$this->includes();
+		$this->init();
+	}
+
+	public static function instance() {
+		if ( null === self::$instance ) {
+			self::$instance = new self();
+		}
+		return self::$instance;
+	}
+
+	private function includes() {
+		require_once FWE_PLUGIN_DIR . 'includes/helpers.php';
+		require_once FWE_PLUGIN_DIR . 'includes/class-db.php';
+		require_once FWE_PLUGIN_DIR . 'includes/class-cpt.php';
+		require_once FWE_PLUGIN_DIR . 'includes/class-admin-core.php';
+		require_once FWE_PLUGIN_DIR . 'includes/class-geocode.php';
+		require_once __DIR__ . '/class-rest.php';
+		require_once FWE_PLUGIN_DIR . 'includes/class-frontend.php';
+		require_once FWE_PLUGIN_DIR . 'includes/class-ui-centers.php';
+		require_once FWE_PLUGIN_DIR . 'includes/class-forecast.php';
+
+	}
+
+	private function init() {
+    	$this->db = new FW_Elements_DB();
+    	
+    	new FW_Elements_Frontend( $this->db );
+    	
+    	
+    	new FW_Elements_UI_Centers();
+    
+    	// REST API
+    	new FW_Elements_REST( $this->db );
+    
+    	// CPT + metabox
+    	new FW_Elements_CPT();
+    
+    	// Admin
+    	if ( is_admin() ) {
+    		new FW_Elements_Admin_Core( $this->db );
+    	}
+    
+    	register_activation_hook( FWE_PLUGIN_FILE, array( $this, 'activate' ) );
+    }
+
+
+
+
+	public function activate() {
+		// Crear/actualizar tablas al activar (sin UI)
+		if ( $this->db ) {
+			$this->db->create_or_update_tables();
+		}
+	}
+}
