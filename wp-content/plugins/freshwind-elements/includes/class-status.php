@@ -104,19 +104,98 @@ class FW_Elements_Status {
 	 * @param array $data Datos combinados (centro + forecast + snapshot)
 	 * @return int Score 0-100
 	 */
-	private function calculate_score( $data ) {
-		// TODO: Implementar lógica de scoring
-		return 0;
-	}
+        private function calculate_score( $data ) {
+        $score = 50; // Base: condiciones "normales"
 
-	/**
-	 * Determina el estado general: ideal / good / regular / bad
-	 * 
-	 * @param int $score Score calculado (0-100)
-	 * @return string
-	 */
-	private function get_status_label( $score ) {
-		// TODO: Implementar umbrales
-		return 'unknown';
-	}
+        // 1. TEMPERATURA (-5 a 5°C es ideal para esquí)
+        $temp = $data['temp_current'] ?? null;
+        if ( $temp !== null ) {
+            if ( $temp >= -5 && $temp <= 5 ) {
+                $score += 20; // Temperatura ideal
+            } elseif ( $temp >= -10 && $temp < -5 ) {
+                $score += 10; // Fría pero aceptable
+            } elseif ( $temp > 5 && $temp <= 10 ) {
+                $score += 5; // Un poco cálida
+            } elseif ( $temp < -15 ) {
+                $score -= 15; // Demasiado fría
+            } elseif ( $temp > 10 ) {
+                $score -= 20; // Demasiado cálida (nieve se derrite)
+            }
+        }
+
+        // 2. VIENTO (<20 km/h es bueno, >40 km/h es malo)
+        $wind = $data['wind_current'] ?? null;
+        if ( $wind !== null ) {
+            if ( $wind < 10 ) {
+                $score += 15; // Viento calmo, ideal
+            } elseif ( $wind >= 10 && $wind < 20 ) {
+                $score += 10; // Viento leve
+            } elseif ( $wind >= 20 && $wind < 30 ) {
+                $score += 0; // Viento moderado
+            } elseif ( $wind >= 30 && $wind < 40 ) {
+                $score -= 10; // Viento fuerte
+            } else {
+                $score -= 25; // Viento muy fuerte (peligroso)
+            }
+        }
+
+        // 3. RACHAS DE VIENTO (si hay rachas >50 km/h, penalizar más)
+        $gusts = $data['wind_gusts'] ?? null;
+        if ( $gusts !== null && $gusts > 50 ) {
+            $score -= 15; // Rachas peligrosas
+        }
+
+        // 4. PRECIPITACIÓN ACTUAL (lluvia penaliza, nieve bonifica)
+        $precip = $data['precip_current'] ?? null;
+        $weather_code = $data['weather_code'] ?? null;
+        
+        if ( $precip !== null && $precip > 0 ) {
+            // Si hay precipitación, depende del weather_code
+            // Códigos Open-Meteo: 71-77 = nieve, 61-67 = lluvia
+            if ( $weather_code >= 71 && $weather_code <= 77 ) {
+                $score += 10; // ¡Nevando! Bueno para esquí
+            } elseif ( $weather_code >= 61 && $weather_code <= 67 ) {
+                $score -= 20; // Lloviendo, malo
+            }
+        }
+
+        // 5. CONDICIONES GENERALES (weather_code)
+        if ( $weather_code !== null ) {
+            // 0-3: Despejado/parcialmente nublado → bueno
+            if ( $weather_code <= 3 ) {
+                $score += 10;
+            }
+            // 45-48: Niebla → reduce visibilidad
+            elseif ( $weather_code >= 45 && $weather_code <= 48 ) {
+                $score -= 10;
+            }
+            // 95-99: Tormenta
+            elseif ( $weather_code >= 95 ) {
+                $score -= 30;
+            }
+        }
+
+            // Limitar score entre 0 y 100
+            $score = max( 0, min( 100, $score ) );
+
+            return (int) $score;
+        }
+
+        /**
+         * Determina el estado general: ideal / good / regular / bad
+         * 
+         * @param int $score Score calculado (0-100)
+         * @return string
+         */
+        private function get_status_label( $score ) {
+        if ( $score >= 80 ) {
+            return 'ideal';
+        } elseif ( $score >= 60 ) {
+            return 'good';
+        } elseif ( $score >= 40 ) {
+            return 'regular';
+        } else {
+            return 'bad';
+        }
+    }
 }

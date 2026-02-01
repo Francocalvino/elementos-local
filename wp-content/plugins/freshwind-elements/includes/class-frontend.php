@@ -3,14 +3,15 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 
 class FW_Elements_Frontend {
 
-	/** @var FW_Elements_DB */
-	private $db;
+		/** @var FW_Elements_DB */
+		private $db;
 
-	public function __construct( FW_Elements_DB $db ) {
+		public function __construct( FW_Elements_DB $db ) {
 		$this->db = $db;
 
 		add_action( 'wp_enqueue_scripts', array( $this, 'register_assets' ) );
 		add_shortcode( 'fwe_centers_map', array( $this, 'shortcode_centers_map' ) );
+		add_shortcode( 'fwe_test_status', array( $this, 'shortcode_test_status' ) );
 	}
 
 	public function register_assets() {
@@ -145,6 +146,78 @@ class FW_Elements_Frontend {
 			     style="height: <?php echo esc_attr( $height ); ?>px;"></div>
 
 			<div class="fwe-centers-map-status" data-for="<?php echo esc_attr( $map_id ); ?>"></div>
+		</div>
+		<?php
+		return ob_get_clean();
+	}
+
+
+		/**
+	 * Shortcode temporal de testing
+	 * Uso: [fwe_test_status id="2"]
+	 */
+	public function shortcode_test_status( $atts ) {
+		$atts = shortcode_atts( array(
+			'id' => 0,
+		), $atts );
+
+		$center_id = absint( $atts['id'] );
+		if ( $center_id <= 0 ) {
+			return '<p style="color:red;">ERROR: Falta ID del centro. Uso: [fwe_test_status id="2"]</p>';
+		}
+
+		// Obtener instancia del plugin
+		$plugin = freshwind_elements();
+		
+		// Llamar a get_current_status
+		$status = $plugin->status->get_current_status( $center_id );
+
+		if ( is_wp_error( $status ) ) {
+			return '<p style="color:red;">ERROR: ' . esc_html( $status->get_error_message() ) . '</p>';
+		}
+
+		// Renderizar resultado en HTML para debug
+		ob_start();
+		?>
+		<div style="border: 2px solid #333; padding: 20px; margin: 20px 0; background: #f9f9f9; font-family: monospace;">
+			<h3 style="margin-top:0;">🎿 <?php echo esc_html( $status['center_name'] ); ?></h3>
+			
+			<p><strong>Estado:</strong> 
+				<span style="font-size: 20px; font-weight: bold; color: 
+					<?php 
+					if ( $status['status'] === 'ideal' ) echo '#28a745';
+					elseif ( $status['status'] === 'good' ) echo '#17a2b8';
+					elseif ( $status['status'] === 'regular' ) echo '#ffc107';
+					else echo '#dc3545';
+					?>
+				">
+					<?php echo strtoupper( esc_html( $status['status'] ) ); ?>
+				</span>
+			</p>
+			
+			<p><strong>Score:</strong> <?php echo (int) $status['score']; ?> / 100</p>
+			
+			<hr />
+			
+			<h4>📊 Datos actuales:</h4>
+			<ul>
+				<li><strong>Temperatura:</strong> <?php echo isset( $status['data']['temp_current'] ) ? round( $status['data']['temp_current'], 1 ) . '°C' : 'N/A'; ?></li>
+				<li><strong>Viento:</strong> <?php echo isset( $status['data']['wind_current'] ) ? round( $status['data']['wind_current'], 1 ) . ' km/h' : 'N/A'; ?></li>
+				<li><strong>Rachas:</strong> <?php echo isset( $status['data']['wind_gusts'] ) ? round( $status['data']['wind_gusts'], 1 ) . ' km/h' : 'N/A'; ?></li>
+				<li><strong>Precipitación:</strong> <?php echo isset( $status['data']['precip_current'] ) ? round( $status['data']['precip_current'], 1 ) . ' mm' : 'N/A'; ?></li>
+			</ul>
+			
+			<hr />
+			
+			<p style="font-size: 12px; color: #666;">
+				<strong>Última actualización:</strong> <?php echo esc_html( $status['last_updated'] ); ?><br>
+				<strong>Ubicación:</strong> <?php echo esc_html( $status['data']['region'] ?? '' ); ?>, <?php echo esc_html( $status['data']['country'] ?? '' ); ?>
+			</p>
+			
+			<details style="margin-top: 15px;">
+				<summary style="cursor: pointer; font-weight: bold;">🔍 Ver datos RAW (debug)</summary>
+				<pre style="background: #222; color: #0f0; padding: 10px; overflow-x: auto; font-size: 11px; margin-top: 10px;"><?php echo esc_html( print_r( $status, true ) ); ?></pre>
+			</details>
 		</div>
 		<?php
 		return ob_get_clean();
