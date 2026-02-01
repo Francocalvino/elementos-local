@@ -17,6 +17,29 @@ class FW_Elements_Frontend {
 
 	public function register_assets() {
 
+		wp_enqueue_style(
+			'leaflet-css',
+			'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',
+			array(),
+			'1.9.4'
+		);
+
+		wp_enqueue_script(
+			'leaflet-js',
+			'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',
+			array(),
+			'1.9.4',
+			true
+		);
+
+		// CSS del comparador
+		wp_enqueue_style(
+			'fwe-compare-ui',
+			FWE_PLUGIN_URL . 'assets/css/compare-ui.css',
+			array(),
+			FWE_VERSION
+		);
+
 		// Leaflet (CDN)
 		wp_register_style(
 			'fwe-leaflet',
@@ -71,6 +94,8 @@ class FW_Elements_Frontend {
 			defined('FWE_VERSION') ? FWE_VERSION : 'dev',
 			true
 		);
+
+	
 	}
 
 	/**
@@ -225,103 +250,122 @@ class FW_Elements_Frontend {
 	}
 
 	/**
-	 * Shortcode de comparación de centros
-	 * Uso: [fwe_centers_compare]
-	 */
-	public function shortcode_centers_compare( $atts ) {
-		$atts = shortcode_atts( array(
-			'limit' => 20, // máximo de centros a mostrar
-		), $atts );
+ * Shortcode de comparación de centros (versión mejorada con cards)
+ * Uso: [fwe_compare]
+ */
+public function shortcode_centers_compare( $atts ) {
+	$atts = shortcode_atts( array(
+		'limit' => 20,
+	), $atts );
 
-		// Obtener todos los centros
-		global $wpdb;
-		$table = $this->db->get_centers_table_name();
-		$centers = $wpdb->get_results( "SELECT id, post_id FROM {$table} ORDER BY id ASC LIMIT " . absint( $atts['limit'] ), ARRAY_A );
+	// Obtener todos los centros
+	global $wpdb;
+	$table = $this->db->get_centers_table_name();
+	$centers = $wpdb->get_results( "SELECT id, post_id FROM {$table} ORDER BY id ASC LIMIT " . absint( $atts['limit'] ), ARRAY_A );
 
-		if ( empty( $centers ) ) {
-			return '<p>No hay centros disponibles.</p>';
-		}
-
-		// Obtener instancia del plugin
-		$plugin = freshwind_elements();
-
-		// Recopilar status de todos los centros
-		$results = array();
-		foreach ( $centers as $center ) {
-			$status = $plugin->status->get_current_status( $center['id'] );
-			if ( ! is_wp_error( $status ) ) {
-				$results[] = $status;
-			}
-		}
-
-		if ( empty( $results ) ) {
-			return '<p>No se pudieron obtener datos de los centros.</p>';
-		}
-
-		// Ordenar por score (de mayor a menor)
-		usort( $results, function( $a, $b ) {
-			return $b['score'] - $a['score'];
-		});
-
-		// Renderizar tabla comparativa
-		ob_start();
-		?>
-		<div style="overflow-x: auto; margin: 20px 0;">
-			<table style="width: 100%; border-collapse: collapse; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
-				<thead>
-					<tr style="background: #333; color: #fff;">
-						<th style="padding: 12px; text-align: left; border-bottom: 2px solid #ddd;">🏔️ Centro</th>
-						<th style="padding: 12px; text-align: center; border-bottom: 2px solid #ddd;">Estado</th>
-						<th style="padding: 12px; text-align: center; border-bottom: 2px solid #ddd;">Score</th>
-						<th style="padding: 12px; text-align: center; border-bottom: 2px solid #ddd;">🌡️ Temp</th>
-						<th style="padding: 12px; text-align: center; border-bottom: 2px solid #ddd;">💨 Viento</th>
-						<th style="padding: 12px; text-align: center; border-bottom: 2px solid #ddd;">📍 Ubicación</th>
-					</tr>
-				</thead>
-				<tbody>
-					<?php foreach ( $results as $index => $item ) : ?>
-						<?php
-						$status_color = '#999';
-						if ( $item['status'] === 'ideal' ) $status_color = '#28a745';
-						elseif ( $item['status'] === 'good' ) $status_color = '#17a2b8';
-						elseif ( $item['status'] === 'regular' ) $status_color = '#ffc107';
-						else $status_color = '#dc3545';
-
-						$row_bg = $index % 2 === 0 ? '#f9f9f9' : '#fff';
-						?>
-						<tr style="background: <?php echo $row_bg; ?>;">
-							<td style="padding: 12px; border-bottom: 1px solid #ddd; font-weight: bold;">
-								<?php echo esc_html( $item['center_name'] ); ?>
-							</td>
-							<td style="padding: 12px; border-bottom: 1px solid #ddd; text-align: center;">
-								<span style="display: inline-block; padding: 4px 12px; border-radius: 12px; background: <?php echo $status_color; ?>; color: #fff; font-weight: bold; font-size: 12px; text-transform: uppercase;">
-									<?php echo esc_html( $item['status'] ); ?>
-								</span>
-							</td>
-							<td style="padding: 12px; border-bottom: 1px solid #ddd; text-align: center; font-weight: bold; font-size: 18px;">
-								<?php echo (int) $item['score']; ?>
-							</td>
-							<td style="padding: 12px; border-bottom: 1px solid #ddd; text-align: center;">
-								<?php echo isset( $item['data']['temp_current'] ) ? round( $item['data']['temp_current'], 1 ) . '°C' : 'N/A'; ?>
-							</td>
-							<td style="padding: 12px; border-bottom: 1px solid #ddd; text-align: center;">
-								<?php echo isset( $item['data']['wind_current'] ) ? round( $item['data']['wind_current'], 1 ) . ' km/h' : 'N/A'; ?>
-							</td>
-							<td style="padding: 12px; border-bottom: 1px solid #ddd; text-align: center; font-size: 13px; color: #666;">
-								<?php echo esc_html( $item['data']['region'] ?? '' ); ?>, <?php echo esc_html( $item['data']['country'] ?? '' ); ?>
-							</td>
-						</tr>
-					<?php endforeach; ?>
-				</tbody>
-			</table>
-		</div>
-		
-		<p style="font-size: 12px; color: #666; text-align: right; margin-top: 10px;">
-			Última actualización: <?php echo current_time( 'Y-m-d H:i:s' ); ?>
-		</p>
-		<?php
-		return ob_get_clean();
+	if ( empty( $centers ) ) {
+		return '<p>No hay centros disponibles.</p>';
 	}
+
+	// Obtener instancia del plugin
+	$plugin = freshwind_elements();
+
+	// Recopilar status de todos los centros
+	$results = array();
+	foreach ( $centers as $center ) {
+		$status = $plugin->status->get_current_status( $center['id'] );
+		if ( ! is_wp_error( $status ) ) {
+			$results[] = $status;
+		}
+	}
+
+	if ( empty( $results ) ) {
+		return '<p>No se pudieron obtener datos de los centros.</p>';
+	}
+
+	// Ordenar por score (de mayor a menor)
+	usort( $results, function( $a, $b ) {
+		return $b['score'] - $a['score'];
+	});
+
+	// Renderizar grid de cards
+	ob_start();
+	?>
+	<div class="fwe-compare-wrapper">
+		
+		<div class="fwe-compare-header">
+			<h2>🎿 Comparador de Centros de Ski</h2>
+			<p>Condiciones en tiempo real - Ordenados por mejores condiciones</p>
+		</div>
+
+		<div class="fwe-compare-grid">
+			<?php foreach ( $results as $item ) : ?>
+				<?php
+				$status_class = 'status-' . esc_attr( $item['status'] );
+				$temp = $item['data']['temp_current'] ?? null;
+				$wind = $item['data']['wind_current'] ?? null;
+				$region = $item['data']['region'] ?? '';
+				$country = $item['data']['country'] ?? '';
+				?>
+				
+				<div class="fwe-center-card <?php echo $status_class; ?>">
+					
+					<!-- Header -->
+					<div class="fwe-card-header">
+						<h3 class="fwe-card-title"><?php echo esc_html( $item['center_name'] ); ?></h3>
+						<span class="fwe-card-badge <?php echo $status_class; ?>">
+							<?php echo esc_html( $item['status'] ); ?>
+						</span>
+					</div>
+
+					<!-- Score -->
+					<div class="fwe-card-score">
+						<div class="fwe-score-number"><?php echo (int) $item['score']; ?></div>
+						<div class="fwe-score-label">Score General</div>
+					</div>
+
+					<!-- Datos meteorológicos -->
+					<div class="fwe-card-data">
+						
+						<div class="fwe-data-item">
+							<div class="fwe-data-icon">🌡️</div>
+							<div class="fwe-data-value">
+								<?php echo $temp !== null ? round( $temp, 1 ) . '°C' : 'N/A'; ?>
+							</div>
+							<div class="fwe-data-label">Temperatura</div>
+						</div>
+
+						<div class="fwe-data-item">
+							<div class="fwe-data-icon">💨</div>
+							<div class="fwe-data-value">
+								<?php echo $wind !== null ? round( $wind, 1 ) . ' km/h' : 'N/A'; ?>
+							</div>
+							<div class="fwe-data-label">Viento</div>
+						</div>
+
+					</div>
+
+					<!-- Footer -->
+					<div class="fwe-card-footer">
+						<div class="fwe-location">
+							<span>📍</span>
+							<span><?php echo esc_html( $region ); ?>, <?php echo esc_html( $country ); ?></span>
+						</div>
+					</div>
+
+				</div>
+
+			<?php endforeach; ?>
+		</div>
+
+		<div class="fwe-compare-timestamp">
+			⏱️ Última actualización: <?php echo current_time( 'Y-m-d H:i:s' ); ?>
+		</div>
+
+	</div>
+	<?php
+	return ob_get_clean();
+}
 
 
 }
