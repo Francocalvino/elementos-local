@@ -11,6 +11,7 @@ class FW_Elements_Frontend {
 
 		add_action( 'wp_enqueue_scripts', array( $this, 'register_assets' ) );
 		add_shortcode( 'fwe_centers_map', array( $this, 'shortcode_centers_map' ) );
+		add_shortcode( 'fwe_compare', array( $this, 'shortcode_centers_compare' ) );
 		add_shortcode( 'fwe_test_status', array( $this, 'shortcode_test_status' ) );
 	}
 
@@ -222,4 +223,105 @@ class FW_Elements_Frontend {
 		<?php
 		return ob_get_clean();
 	}
+
+	/**
+	 * Shortcode de comparación de centros
+	 * Uso: [fwe_centers_compare]
+	 */
+	public function shortcode_centers_compare( $atts ) {
+		$atts = shortcode_atts( array(
+			'limit' => 20, // máximo de centros a mostrar
+		), $atts );
+
+		// Obtener todos los centros
+		global $wpdb;
+		$table = $this->db->get_centers_table_name();
+		$centers = $wpdb->get_results( "SELECT id, post_id FROM {$table} ORDER BY id ASC LIMIT " . absint( $atts['limit'] ), ARRAY_A );
+
+		if ( empty( $centers ) ) {
+			return '<p>No hay centros disponibles.</p>';
+		}
+
+		// Obtener instancia del plugin
+		$plugin = freshwind_elements();
+
+		// Recopilar status de todos los centros
+		$results = array();
+		foreach ( $centers as $center ) {
+			$status = $plugin->status->get_current_status( $center['id'] );
+			if ( ! is_wp_error( $status ) ) {
+				$results[] = $status;
+			}
+		}
+
+		if ( empty( $results ) ) {
+			return '<p>No se pudieron obtener datos de los centros.</p>';
+		}
+
+		// Ordenar por score (de mayor a menor)
+		usort( $results, function( $a, $b ) {
+			return $b['score'] - $a['score'];
+		});
+
+		// Renderizar tabla comparativa
+		ob_start();
+		?>
+		<div style="overflow-x: auto; margin: 20px 0;">
+			<table style="width: 100%; border-collapse: collapse; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+				<thead>
+					<tr style="background: #333; color: #fff;">
+						<th style="padding: 12px; text-align: left; border-bottom: 2px solid #ddd;">🏔️ Centro</th>
+						<th style="padding: 12px; text-align: center; border-bottom: 2px solid #ddd;">Estado</th>
+						<th style="padding: 12px; text-align: center; border-bottom: 2px solid #ddd;">Score</th>
+						<th style="padding: 12px; text-align: center; border-bottom: 2px solid #ddd;">🌡️ Temp</th>
+						<th style="padding: 12px; text-align: center; border-bottom: 2px solid #ddd;">💨 Viento</th>
+						<th style="padding: 12px; text-align: center; border-bottom: 2px solid #ddd;">📍 Ubicación</th>
+					</tr>
+				</thead>
+				<tbody>
+					<?php foreach ( $results as $index => $item ) : ?>
+						<?php
+						$status_color = '#999';
+						if ( $item['status'] === 'ideal' ) $status_color = '#28a745';
+						elseif ( $item['status'] === 'good' ) $status_color = '#17a2b8';
+						elseif ( $item['status'] === 'regular' ) $status_color = '#ffc107';
+						else $status_color = '#dc3545';
+
+						$row_bg = $index % 2 === 0 ? '#f9f9f9' : '#fff';
+						?>
+						<tr style="background: <?php echo $row_bg; ?>;">
+							<td style="padding: 12px; border-bottom: 1px solid #ddd; font-weight: bold;">
+								<?php echo esc_html( $item['center_name'] ); ?>
+							</td>
+							<td style="padding: 12px; border-bottom: 1px solid #ddd; text-align: center;">
+								<span style="display: inline-block; padding: 4px 12px; border-radius: 12px; background: <?php echo $status_color; ?>; color: #fff; font-weight: bold; font-size: 12px; text-transform: uppercase;">
+									<?php echo esc_html( $item['status'] ); ?>
+								</span>
+							</td>
+							<td style="padding: 12px; border-bottom: 1px solid #ddd; text-align: center; font-weight: bold; font-size: 18px;">
+								<?php echo (int) $item['score']; ?>
+							</td>
+							<td style="padding: 12px; border-bottom: 1px solid #ddd; text-align: center;">
+								<?php echo isset( $item['data']['temp_current'] ) ? round( $item['data']['temp_current'], 1 ) . '°C' : 'N/A'; ?>
+							</td>
+							<td style="padding: 12px; border-bottom: 1px solid #ddd; text-align: center;">
+								<?php echo isset( $item['data']['wind_current'] ) ? round( $item['data']['wind_current'], 1 ) . ' km/h' : 'N/A'; ?>
+							</td>
+							<td style="padding: 12px; border-bottom: 1px solid #ddd; text-align: center; font-size: 13px; color: #666;">
+								<?php echo esc_html( $item['data']['region'] ?? '' ); ?>, <?php echo esc_html( $item['data']['country'] ?? '' ); ?>
+							</td>
+						</tr>
+					<?php endforeach; ?>
+				</tbody>
+			</table>
+		</div>
+		
+		<p style="font-size: 12px; color: #666; text-align: right; margin-top: 10px;">
+			Última actualización: <?php echo current_time( 'Y-m-d H:i:s' ); ?>
+		</p>
+		<?php
+		return ob_get_clean();
+	}
+
+
 }
