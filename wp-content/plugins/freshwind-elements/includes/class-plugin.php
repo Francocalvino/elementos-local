@@ -8,6 +8,9 @@ final class FW_Elements_Plugin {
 	/** @var FW_Elements_DB */
 	public $db;
 
+	/** @var FW_Elements_Status */
+	public $status;
+
 	private function __construct() {
 		$this->includes();
 		$this->init();
@@ -30,33 +33,35 @@ final class FW_Elements_Plugin {
 		require_once FWE_PLUGIN_DIR . 'includes/class-frontend.php';
 		require_once FWE_PLUGIN_DIR . 'includes/class-ui-centers.php';
 		require_once FWE_PLUGIN_DIR . 'includes/class-forecast.php';
-
+		require_once FWE_PLUGIN_DIR . 'includes/class-status.php';
 	}
 
 	private function init() {
-    	$this->db = new FW_Elements_DB();
-    	
-    	new FW_Elements_Frontend( $this->db );
-    	
-    	
-    	new FW_Elements_UI_Centers();
-    
-    	// REST API
-    	new FW_Elements_REST( $this->db );
-    
-    	// CPT + metabox
-    	new FW_Elements_CPT();
-    
-    	// Admin
-    	if ( is_admin() ) {
-    		new FW_Elements_Admin_Core( $this->db );
-    	}
-    
-    	register_activation_hook( FWE_PLUGIN_FILE, array( $this, 'activate' ) );
-    }
-
-
-
+		$this->db = new FW_Elements_DB();
+		
+		// Forecast
+		$forecast = new FW_Elements_Forecast( $this->db );
+		
+		// Status (core del MVP)
+		$this->status = new FW_Elements_Status( $this->db, $forecast );
+		
+		new FW_Elements_Frontend( $this->db );
+		
+		new FW_Elements_UI_Centers();
+	
+		// REST API
+		new FW_Elements_REST( $this->db );
+	
+		// CPT + metabox
+		new FW_Elements_CPT();
+	
+		// Admin
+		if ( is_admin() ) {
+			new FW_Elements_Admin_Core( $this->db );
+		}
+	
+		register_activation_hook( FWE_PLUGIN_FILE, array( $this, 'activate' ) );
+	}
 
 	public function activate() {
 		// Crear/actualizar tablas al activar (sin UI)

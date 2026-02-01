@@ -61,8 +61,10 @@ define( 'NONCE_SALT',        '=X@kWVDZ1s}lAdyEKq/`aKJ4/ 2z|qO6_Fnz_>#TpY;s&k>{#M
 define( 'WP_CACHE_KEY_SALT', '~BC#(CMw[G& tY6>aXCn|=N]z;!41cO&7-NPfk0;6}i~Zd4{nUV/-2fZMGkGG^8=' );
 
 define('WP_DEBUG', true);
+define('WP_DEBUG_DISPLAY', false);
 define('WP_DEBUG_LOG', true);
-define('WP_DEBUG_DISPLAY', true);
+@ini_set('display_errors', 0);
+
 
 
 
