@@ -6936,3 +6936,445 @@ Stack trace:
 [02-Feb-2026 17:12:15 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
 [02-Feb-2026 17:13:22 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
 [02-Feb-2026 17:13:23 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:15:22 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:15:23 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:17:24 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:17:25 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:19:24 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:19:26 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:19:44 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:19:48 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:19:53 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:19:55 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:20:11 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:20:13 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:21:26 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:21:27 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:23:26 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:23:28 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:30:40 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:30:46 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:30:47 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:31:14 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:31:25 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:33:26 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:33:27 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:35:27 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:35:28 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:37:28 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:37:29 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:39:29 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:39:30 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:39:31 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:39:31 UTC] FWE DEBUG center_id=1 data_json=Array
+(
+    [nombre_centro] => La Molina
+    [parte_nieve_url] => https://pirineu365.cat/es/lamolina/en-directo/infonieve/
+    [snow_min_cm] => 30
+    [snow_max_cm] => 30
+    [desnivel] => 870 m
+    [km_pistas] => 71 km
+    [telefono] => +34 972 892 031
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.537 m
+    [cota_minima] => 1.667 m
+    [numero_pistas] => 38   Intermedias: 22   Difíciles: 6  Total pistas: 66
+    [telecabinas] => 1
+    [telesillas] => 8
+    [telesquis] => 3
+    [alfombras_mecanicas] => 4
+    [snowparks] => 4
+    [canones_nieve] => 602
+)
+
+[02-Feb-2026 17:39:31 UTC] FWE DEBUG center_id=2 data_json=Array
+(
+    [nombre_centro] => Baqueira Beret
+    [parte_nieve_url] => https://www.baqueira.es/meteorologia
+    [snow_min_cm] => 75
+    [snow_max_cm] => 250
+    [km_pistas] => 169 km
+    [terreno_esquiable] => 2273.00
+    [telefono] => +34 973 639 000
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.610 m
+    [cota_minima] => 1.500 m
+    [numero_pistas] => 53   Intermedias: 56   Difíciles: 18  Total pistas: 127
+    [telecabinas] => 1
+    [telesillas] => 18
+    [telesquis] => 6
+    [telecuerdas] => 2
+    [alfombras_mecanicas] => 7
+    [snowparks] => 3
+    [canones_nieve] => 822
+)
+
+[02-Feb-2026 17:39:31 UTC] FWE DEBUG center_id=45 data_json=Array
+(
+    [nombre_centro] => Sierra Nevada
+    [km_pistas] => 110.4 km
+    [telefono] => 958 70 80 90
+    [parte_nieve] => Enlace al parte oficial
+    [cota_maxima] => 3.300 m
+    [cota_minima] => 2.100 m
+    [numero_pistas] => 78   Intermedias: 54   Difíciles: 7  Total pistas: 139
+    [telecabinas] => 2
+    [telesillas] => 14
+    [telesquis] => 2
+    [alfombras_mecanicas] => 4
+    [snowparks] => 5
+    [canones_nieve] => 479
+)
+
+[02-Feb-2026 17:39:31 UTC] FWE DEBUG center_id=69 data_json=Array
+(
+    [nombre_centro] => Alto Campoo
+    [parte_nieve_url] => http://altocampoo.com/partes-y-previsiones/prevision-del-tiempo
+    [desnivel] => 475 m
+    [km_pistas] => 23.7 km
+    [telefono] => +34 942 779 223
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.125 m
+    [cota_minima] => 1.650 m
+    [numero_pistas] => 14   Intermedias: 9   Total pistas: 23
+    [telesillas] => 4
+    [telesquis] => 6
+    [alfombras_mecanicas] => 1
+    [snowparks] => 4
+)
+
+[02-Feb-2026 17:39:31 UTC] FWE DEBUG center_id=70 data_json=Array
+(
+    [nombre_centro] => Port Ainé
+    [parte_nieve_url] => https://www.portaine.cat/es/invierno/estacion/parte-nieve/
+    [snow_min_cm] => 30
+    [snow_max_cm] => 30
+    [desnivel] => 790 m
+    [km_pistas] => 26.7 km
+    [terreno_esquiable] => 48.00
+    [telefono] => +34 973 627 607
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.440 m
+    [cota_minima] => 1.650 m
+    [numero_pistas] => 10   Intermedias: 11   Difíciles: 4  Total pistas: 25
+    [telesillas] => 3
+    [telesquis] => 3
+    [alfombras_mecanicas] => 2
+    [snowparks] => 3
+    [canones_nieve] => 137
+)
+
+[02-Feb-2026 17:39:31 UTC] FWE DEBUG center_id=72 data_json=Array
+(
+    [nombre_centro] => Candanchú
+    [parte_nieve_url] => https://tienda.astuncandanchu.com/partenieve/partenieve
+    [desnivel] => 870 m
+    [km_pistas] => 101 km
+    [telefono] => +34 974 373 194
+    [parte_nieve] => Enlance al parte de nieve oficial
+    [cota_maxima] => 2.400 m
+    [cota_minima] => 1.530 m
+    [numero_pistas] => 45   Intermedias: 35   Difíciles: 30  Total pistas: 110
+    [telesillas] => 11
+    [telesquis] => 22
+    [alfombras_mecanicas] => 7
+    [snowparks] => 3
+)
+
+[02-Feb-2026 17:39:31 UTC] FWE DEBUG center_id=73 data_json=Array
+(
+    [nombre_centro] => Masella
+    [parte_nieve_url] => http://www.masella.com/ca/infoneu
+    [desnivel] => 935 m
+    [km_pistas] => 74 km
+    [telefono] => +34 972 144 000
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.535 m
+    [cota_minima] => 1.600 m
+    [numero_pistas] => 33   Intermedias: 22   Difíciles: 10  Total pistas: 65
+    [telesillas] => 5
+    [telesquis] => 6
+    [telecuerdas] => 2
+    [alfombras_mecanicas] => 4
+    [snowparks] => 3
+    [canones_nieve] => 578
+)
+
+[02-Feb-2026 17:39:33 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:39:36 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:39:37 UTC] FWE DEBUG center_id=1 data_json=Array
+(
+    [nombre_centro] => La Molina
+    [parte_nieve_url] => https://pirineu365.cat/es/lamolina/en-directo/infonieve/
+    [snow_min_cm] => 30
+    [snow_max_cm] => 30
+    [desnivel] => 870 m
+    [km_pistas] => 71 km
+    [telefono] => +34 972 892 031
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.537 m
+    [cota_minima] => 1.667 m
+    [numero_pistas] => 38   Intermedias: 22   Difíciles: 6  Total pistas: 66
+    [telecabinas] => 1
+    [telesillas] => 8
+    [telesquis] => 3
+    [alfombras_mecanicas] => 4
+    [snowparks] => 4
+    [canones_nieve] => 602
+)
+
+[02-Feb-2026 17:39:37 UTC] FWE DEBUG center_id=2 data_json=Array
+(
+    [nombre_centro] => Baqueira Beret
+    [parte_nieve_url] => https://www.baqueira.es/meteorologia
+    [snow_min_cm] => 75
+    [snow_max_cm] => 250
+    [km_pistas] => 169 km
+    [terreno_esquiable] => 2273.00
+    [telefono] => +34 973 639 000
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.610 m
+    [cota_minima] => 1.500 m
+    [numero_pistas] => 53   Intermedias: 56   Difíciles: 18  Total pistas: 127
+    [telecabinas] => 1
+    [telesillas] => 18
+    [telesquis] => 6
+    [telecuerdas] => 2
+    [alfombras_mecanicas] => 7
+    [snowparks] => 3
+    [canones_nieve] => 822
+)
+
+[02-Feb-2026 17:39:37 UTC] FWE DEBUG center_id=45 data_json=Array
+(
+    [nombre_centro] => Sierra Nevada
+    [km_pistas] => 110.4 km
+    [telefono] => 958 70 80 90
+    [parte_nieve] => Enlace al parte oficial
+    [cota_maxima] => 3.300 m
+    [cota_minima] => 2.100 m
+    [numero_pistas] => 78   Intermedias: 54   Difíciles: 7  Total pistas: 139
+    [telecabinas] => 2
+    [telesillas] => 14
+    [telesquis] => 2
+    [alfombras_mecanicas] => 4
+    [snowparks] => 5
+    [canones_nieve] => 479
+)
+
+[02-Feb-2026 17:39:37 UTC] FWE DEBUG center_id=69 data_json=Array
+(
+    [nombre_centro] => Alto Campoo
+    [parte_nieve_url] => http://altocampoo.com/partes-y-previsiones/prevision-del-tiempo
+    [desnivel] => 475 m
+    [km_pistas] => 23.7 km
+    [telefono] => +34 942 779 223
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.125 m
+    [cota_minima] => 1.650 m
+    [numero_pistas] => 14   Intermedias: 9   Total pistas: 23
+    [telesillas] => 4
+    [telesquis] => 6
+    [alfombras_mecanicas] => 1
+    [snowparks] => 4
+)
+
+[02-Feb-2026 17:39:37 UTC] FWE DEBUG center_id=70 data_json=Array
+(
+    [nombre_centro] => Port Ainé
+    [parte_nieve_url] => https://www.portaine.cat/es/invierno/estacion/parte-nieve/
+    [snow_min_cm] => 30
+    [snow_max_cm] => 30
+    [desnivel] => 790 m
+    [km_pistas] => 26.7 km
+    [terreno_esquiable] => 48.00
+    [telefono] => +34 973 627 607
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.440 m
+    [cota_minima] => 1.650 m
+    [numero_pistas] => 10   Intermedias: 11   Difíciles: 4  Total pistas: 25
+    [telesillas] => 3
+    [telesquis] => 3
+    [alfombras_mecanicas] => 2
+    [snowparks] => 3
+    [canones_nieve] => 137
+)
+
+[02-Feb-2026 17:39:37 UTC] FWE DEBUG center_id=72 data_json=Array
+(
+    [nombre_centro] => Candanchú
+    [parte_nieve_url] => https://tienda.astuncandanchu.com/partenieve/partenieve
+    [desnivel] => 870 m
+    [km_pistas] => 101 km
+    [telefono] => +34 974 373 194
+    [parte_nieve] => Enlance al parte de nieve oficial
+    [cota_maxima] => 2.400 m
+    [cota_minima] => 1.530 m
+    [numero_pistas] => 45   Intermedias: 35   Difíciles: 30  Total pistas: 110
+    [telesillas] => 11
+    [telesquis] => 22
+    [alfombras_mecanicas] => 7
+    [snowparks] => 3
+)
+
+[02-Feb-2026 17:39:37 UTC] FWE DEBUG center_id=73 data_json=Array
+(
+    [nombre_centro] => Masella
+    [parte_nieve_url] => http://www.masella.com/ca/infoneu
+    [desnivel] => 935 m
+    [km_pistas] => 74 km
+    [telefono] => +34 972 144 000
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.535 m
+    [cota_minima] => 1.600 m
+    [numero_pistas] => 33   Intermedias: 22   Difíciles: 10  Total pistas: 65
+    [telesillas] => 5
+    [telesquis] => 6
+    [telecuerdas] => 2
+    [alfombras_mecanicas] => 4
+    [snowparks] => 3
+    [canones_nieve] => 578
+)
+
+[02-Feb-2026 17:39:37 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:41:30 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:41:31 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:56:47 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:56:48 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:56:52 UTC] FWE DEBUG center_id=1 data_json=Array
+(
+    [nombre_centro] => La Molina
+    [parte_nieve_url] => https://pirineu365.cat/es/lamolina/en-directo/infonieve/
+    [snow_min_cm] => 30
+    [snow_max_cm] => 30
+    [desnivel] => 870 m
+    [km_pistas] => 71 km
+    [telefono] => +34 972 892 031
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.537 m
+    [cota_minima] => 1.667 m
+    [numero_pistas] => 38   Intermedias: 22   Difíciles: 6  Total pistas: 66
+    [telecabinas] => 1
+    [telesillas] => 8
+    [telesquis] => 3
+    [alfombras_mecanicas] => 4
+    [snowparks] => 4
+    [canones_nieve] => 602
+)
+
+[02-Feb-2026 17:56:52 UTC] FWE DEBUG center_id=2 data_json=Array
+(
+    [nombre_centro] => Baqueira Beret
+    [parte_nieve_url] => https://www.baqueira.es/meteorologia
+    [snow_min_cm] => 75
+    [snow_max_cm] => 250
+    [km_pistas] => 169 km
+    [terreno_esquiable] => 2273.00
+    [telefono] => +34 973 639 000
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.610 m
+    [cota_minima] => 1.500 m
+    [numero_pistas] => 53   Intermedias: 56   Difíciles: 18  Total pistas: 127
+    [telecabinas] => 1
+    [telesillas] => 18
+    [telesquis] => 6
+    [telecuerdas] => 2
+    [alfombras_mecanicas] => 7
+    [snowparks] => 3
+    [canones_nieve] => 822
+)
+
+[02-Feb-2026 17:56:53 UTC] FWE DEBUG center_id=45 data_json=Array
+(
+    [nombre_centro] => Sierra Nevada
+    [km_pistas] => 110.4 km
+    [telefono] => 958 70 80 90
+    [parte_nieve] => Enlace al parte oficial
+    [cota_maxima] => 3.300 m
+    [cota_minima] => 2.100 m
+    [numero_pistas] => 78   Intermedias: 54   Difíciles: 7  Total pistas: 139
+    [telecabinas] => 2
+    [telesillas] => 14
+    [telesquis] => 2
+    [alfombras_mecanicas] => 4
+    [snowparks] => 5
+    [canones_nieve] => 479
+)
+
+[02-Feb-2026 17:56:53 UTC] FWE DEBUG center_id=69 data_json=Array
+(
+    [nombre_centro] => Alto Campoo
+    [parte_nieve_url] => http://altocampoo.com/partes-y-previsiones/prevision-del-tiempo
+    [desnivel] => 475 m
+    [km_pistas] => 23.7 km
+    [telefono] => +34 942 779 223
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.125 m
+    [cota_minima] => 1.650 m
+    [numero_pistas] => 14   Intermedias: 9   Total pistas: 23
+    [telesillas] => 4
+    [telesquis] => 6
+    [alfombras_mecanicas] => 1
+    [snowparks] => 4
+)
+
+[02-Feb-2026 17:56:54 UTC] FWE DEBUG center_id=70 data_json=Array
+(
+    [nombre_centro] => Port Ainé
+    [parte_nieve_url] => https://www.portaine.cat/es/invierno/estacion/parte-nieve/
+    [snow_min_cm] => 30
+    [snow_max_cm] => 30
+    [desnivel] => 790 m
+    [km_pistas] => 26.7 km
+    [terreno_esquiable] => 48.00
+    [telefono] => +34 973 627 607
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.440 m
+    [cota_minima] => 1.650 m
+    [numero_pistas] => 10   Intermedias: 11   Difíciles: 4  Total pistas: 25
+    [telesillas] => 3
+    [telesquis] => 3
+    [alfombras_mecanicas] => 2
+    [snowparks] => 3
+    [canones_nieve] => 137
+)
+
+[02-Feb-2026 17:56:54 UTC] FWE DEBUG center_id=72 data_json=Array
+(
+    [nombre_centro] => Candanchú
+    [parte_nieve_url] => https://tienda.astuncandanchu.com/partenieve/partenieve
+    [desnivel] => 870 m
+    [km_pistas] => 101 km
+    [telefono] => +34 974 373 194
+    [parte_nieve] => Enlance al parte de nieve oficial
+    [cota_maxima] => 2.400 m
+    [cota_minima] => 1.530 m
+    [numero_pistas] => 45   Intermedias: 35   Difíciles: 30  Total pistas: 110
+    [telesillas] => 11
+    [telesquis] => 22
+    [alfombras_mecanicas] => 7
+    [snowparks] => 3
+)
+
+[02-Feb-2026 17:56:55 UTC] FWE DEBUG center_id=73 data_json=Array
+(
+    [nombre_centro] => Masella
+    [parte_nieve_url] => http://www.masella.com/ca/infoneu
+    [desnivel] => 935 m
+    [km_pistas] => 74 km
+    [telefono] => +34 972 144 000
+    [parte_nieve] => Enlace al parte de nieve oficial
+    [cota_maxima] => 2.535 m
+    [cota_minima] => 1.600 m
+    [numero_pistas] => 33   Intermedias: 22   Difíciles: 10  Total pistas: 65
+    [telesillas] => 5
+    [telesquis] => 6
+    [telecuerdas] => 2
+    [alfombras_mecanicas] => 4
+    [snowparks] => 3
+    [canones_nieve] => 578
+)
+
+[02-Feb-2026 17:56:55 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:56:56 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131
+[02-Feb-2026 17:56:57 UTC] PHP Notice:  Function _load_textdomain_just_in_time was called <strong>incorrectly</strong>. Translation loading for the <code>health-check</code> domain was triggered too early. This is usually an indicator for some code in the plugin or theme running too early. Translations should be loaded at the <code>init</code> action or later. Please see <a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/">Debugging in WordPress</a> for more information. (This message was added in version 6.7.0.) in C:\Users\franc\Local Sites\elementos-local\app\public\wp-includes\functions.php on line 6131

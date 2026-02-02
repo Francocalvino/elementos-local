@@ -349,6 +349,7 @@ public function shortcode_centers_compare( $atts ) {
 					$snow_min = $has_snapshot ? $item['data']['snapshot']['snow_min_cm'] : null;
 					$snow_max = $has_snapshot ? $item['data']['snapshot']['snow_max_cm'] : null;
 					$km_pistas = $has_snapshot ? $item['data']['snapshot']['km_pistas'] : null;
+
 					?>
 
 					<?php if ( $snow_min !== null || $snow_max !== null ) : ?>
