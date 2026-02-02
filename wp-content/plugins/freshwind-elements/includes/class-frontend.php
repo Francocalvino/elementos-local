@@ -499,9 +499,10 @@ class FW_Elements_Frontend {
 							$precip = $row['precip_mm'] ?? null;
 
 							// Formatear fecha
-							$date_obj = date_create( $date );
-							$day_name = $date_obj ? date_i18n( 'D', $date_obj->getTimestamp() ) : '';
-							$day_num = $date_obj ? date_i18n( 'd/m', $date_obj->getTimestamp() ) : $date;
+							// Formatear fecha
+							$timestamp = strtotime( $date );
+							$day_name = $timestamp ? date_i18n( 'D', $timestamp ) : '';
+							$day_num = $timestamp ? date_i18n( 'd/m', $timestamp ) : $date;
 							?>
 							<tr>
 								<td class="fwe-forecast-date">
