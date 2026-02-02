@@ -325,7 +325,15 @@ public function shortcode_centers_compare( $atts ) {
 					</div>
 
 					<!-- Datos meteorológicos -->
-					<div class="fwe-card-data">
+					<?php
+						$data_count = 2; // temp + viento siempre
+						if ( $snow_min !== null || $snow_max !== null ) $data_count++;
+						if ( $km_pistas !== null ) $data_count++;
+						if ( $desnivel !== null && $desnivel > 0 ) $data_count++;
+						if ( $lifts !== null && $lifts > 0 ) $data_count++;
+						$has_many = $data_count > 4;
+						?>
+						<div class="fwe-card-data <?php echo $has_many ? 'has-many-items' : ''; ?>">
 						
 						<div class="fwe-data-item">
 							<div class="fwe-data-icon">🌡️</div>
@@ -377,6 +385,32 @@ public function shortcode_centers_compare( $atts ) {
 							<div class="fwe-data-label">Pistas</div>
 						</div>
 					<?php endif; ?>
+
+
+					<?php
+						$desnivel = $has_snapshot ? $item['data']['snapshot']['desnivel'] : null;
+						$lifts = $has_snapshot ? $item['data']['snapshot']['lifts_total'] : null;
+						?>
+
+						<?php if ( $desnivel !== null && $desnivel > 0 ) : ?>
+							<div class="fwe-data-item">
+								<div class="fwe-data-icon">⛰️</div>
+								<div class="fwe-data-value">
+									<?php echo (int) $desnivel . ' m'; ?>
+								</div>
+								<div class="fwe-data-label">Desnivel</div>
+							</div>
+						<?php endif; ?>
+
+						<?php if ( $lifts !== null && $lifts > 0 ) : ?>
+							<div class="fwe-data-item">
+								<div class="fwe-data-icon">🚡</div>
+								<div class="fwe-data-value">
+									<?php echo (int) $lifts; ?>
+								</div>
+								<div class="fwe-data-label">Remontes</div>
+							</div>
+						<?php endif; ?>
 
 
 					</div>
