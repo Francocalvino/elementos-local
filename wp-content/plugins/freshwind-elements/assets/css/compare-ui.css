@@ -226,3 +226,120 @@
 		grid-template-columns: repeat(2, 1fr);
 	}
 }
+
+/* ========================================
+   FWE Forecast Week - Tabla de forecast
+   ======================================== */
+
+.fwe-forecast-wrapper {
+	margin: 30px 0;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.fwe-forecast-header h3 {
+	font-size: 24px;
+	margin: 0 0 20px 0;
+	color: #1a1a1a;
+	text-align: center;
+}
+
+.fwe-forecast-table-wrapper {
+	overflow-x: auto;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.fwe-forecast-table {
+	width: 100%;
+	border-collapse: collapse;
+	min-width: 500px;
+}
+
+.fwe-forecast-table thead {
+	background: #333;
+	color: #fff;
+}
+
+.fwe-forecast-table th {
+	padding: 12px 16px;
+	text-align: center;
+	font-weight: 600;
+	font-size: 14px;
+	border-bottom: 2px solid #ddd;
+}
+
+.fwe-forecast-table tbody tr {
+	border-bottom: 1px solid #e9ecef;
+	transition: background 0.2s ease;
+}
+
+.fwe-forecast-table tbody tr:hover {
+	background: #f8f9fa;
+}
+
+.fwe-forecast-table tbody tr:last-child {
+	border-bottom: none;
+}
+
+.fwe-forecast-table td {
+	padding: 14px 16px;
+	text-align: center;
+	font-size: 14px;
+}
+
+/* Fecha */
+.fwe-forecast-date {
+	text-align: left !important;
+	font-weight: 600;
+}
+
+.fwe-date-day {
+	font-size: 16px;
+	color: #333;
+	text-transform: uppercase;
+}
+
+.fwe-date-num {
+	font-size: 12px;
+	color: #666;
+	margin-top: 2px;
+}
+
+/* Temperatura */
+.fwe-forecast-temp {
+	white-space: nowrap;
+}
+
+.temp-min {
+	color: #17a2b8;
+	font-weight: 600;
+}
+
+.temp-separator {
+	color: #999;
+	margin: 0 4px;
+}
+
+.temp-max {
+	color: #dc3545;
+	font-weight: 600;
+}
+
+/* Sin datos */
+.no-data {
+	color: #ccc;
+	font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+	.fwe-forecast-table {
+		font-size: 13px;
+	}
+	
+	.fwe-forecast-table th,
+	.fwe-forecast-table td {
+		padding: 10px 8px;
+	}
+}

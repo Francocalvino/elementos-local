@@ -511,8 +511,43 @@ class FW_Elements_DB {
 			isset($row['precip_mm']) ? (float) $row['precip_mm'] : 0.0
 		);
 
-		return $this->wpdb->query( $sql );
-	}
-
+		return $this->wpdb->query( $sql ); }
+		/**
+		 * Obtiene el forecast diario de un centro (desde fw_forecast_daily)
+		 * 
+		 * @param int $center_id
+		 * @param int $days Número de días (default 7)
+		 * @return array
+		 */
+		public function get_forecast_daily_for_center( $center_id, $days = 7 ) {
+			$table = $this->table_forecast_daily();
+			$center_id = absint( $center_id );
+			$days = absint( $days );
+			
+			if ( $center_id <= 0 || $days <= 0 ) {
+				return array();
+			}
+			
+			$sql = $this->wpdb->prepare(
+				"SELECT 
+					forecast_date,
+					snow_cm,
+					temp_min,
+					temp_max,
+					wind_max,
+					precip_mm,
+					updated_at
+				FROM {$table}
+				WHERE center_id = %d
+				ORDER BY forecast_date ASC
+				LIMIT %d",
+				$center_id,
+				$days
+			);
+			
+			$rows = $this->wpdb->get_results( $sql, ARRAY_A );
+			
+			return is_array( $rows ) ? $rows : array();
+		}
 
 }
