@@ -1,281 +1,414 @@
 /* ========================================
-   FWE Compare UI - Comparador de Centros
+   ElemenTos - Modern Design System
+   ======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+	/* Colores base */
+	--bg-primary: #fafbfc;
+	--bg-secondary: #ffffff;
+	--bg-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	--bg-gradient-subtle: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+	
+	/* Textos */
+	--text-primary: #1a202c;
+	--text-secondary: #718096;
+	--text-tertiary: #a0aec0;
+	
+	/* Estados */
+	--status-ideal: #48bb78;
+	--status-ideal-bg: #f0fff4;
+	--status-good: #4299e1;
+	--status-good-bg: #ebf8ff;
+	--status-regular: #ed8936;
+	--status-regular-bg: #fffaf0;
+	--status-bad: #f56565;
+	--status-bad-bg: #fff5f5;
+	
+	/* Sombras */
+	--shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.06), 0 1px 2px 0 rgba(0, 0, 0, 0.04);
+	--shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+	--shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.03);
+	--shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+	
+	/* Bordes */
+	--radius-sm: 8px;
+	--radius-md: 12px;
+	--radius-lg: 16px;
+	--radius-xl: 20px;
+	
+	/* Spacing */
+	--space-xs: 8px;
+	--space-sm: 12px;
+	--space-md: 16px;
+	--space-lg: 24px;
+	--space-xl: 32px;
+	--space-2xl: 48px;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+/* ========================================
+   Sección wrapper
+   ======================================== */
+
+.fwe-section-wrapper {
+	background: var(--bg-primary);
+	padding: var(--space-2xl) var(--space-md);
+	font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ========================================
+   Comparador de centros
    ======================================== */
 
 .fwe-compare-wrapper {
-	margin: 30px 0;
-	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	max-width: 1400px;
+	margin: 0 auto;
 }
 
 .fwe-compare-header {
-	margin-bottom: 20px;
 	text-align: center;
+	margin-bottom: var(--space-2xl);
 }
 
 .fwe-compare-header h2 {
-	font-size: 28px;
-	margin: 0 0 8px 0;
-	color: #1a1a1a;
+	font-size: clamp(28px, 5vw, 40px);
+	font-weight: 800;
+	background: var(--bg-gradient);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+	margin: 0 0 var(--space-sm) 0;
+	letter-spacing: -0.02em;
 }
 
 .fwe-compare-header p {
-	font-size: 14px;
-	color: #666;
+	font-size: 16px;
+	color: var(--text-secondary);
+	font-weight: 500;
 	margin: 0;
 }
 
-/* Grid de cards */
+/* ========================================
+   Grid de cards
+   ======================================== */
+
 .fwe-compare-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-	gap: 20px;
-	margin-bottom: 20px;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: var(--space-lg);
+	margin-bottom: var(--space-xl);
 }
 
-/* Card individual */
+/* ========================================
+   Card individual
+   ======================================== */
+
 .fwe-center-card {
-	background: #fff;
-	border-radius: 12px;
-	box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-	padding: 20px;
-	transition: all 0.3s ease;
-	border: 2px solid transparent;
+	background: var(--bg-secondary);
+	border-radius: var(--radius-lg);
+	padding: var(--space-lg);
+	box-shadow: var(--shadow-sm);
+	transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+	border: 1px solid rgba(0, 0, 0, 0.04);
 	position: relative;
 	overflow: hidden;
 }
 
-.fwe-center-card:hover {
-	box-shadow: 0 8px 24px rgba(0,0,0,0.12);
-	transform: translateY(-4px);
-}
-
-/* Barra de color según estado */
 .fwe-center-card::before {
 	content: '';
 	position: absolute;
 	top: 0;
 	left: 0;
-	width: 100%;
+	right: 0;
 	height: 4px;
-	background: var(--status-color, #ccc);
+	background: var(--bg-gradient);
+	opacity: 0;
+	transition: opacity 0.3s ease;
 }
 
-.fwe-center-card.status-ideal::before { background: #28a745; }
-.fwe-center-card.status-good::before { background: #17a2b8; }
-.fwe-center-card.status-regular::before { background: #ffc107; }
-.fwe-center-card.status-bad::before { background: #dc3545; }
+.fwe-center-card:hover {
+	transform: translateY(-4px);
+	box-shadow: var(--shadow-xl);
+	border-color: rgba(102, 126, 234, 0.2);
+}
 
-/* Header del card */
+.fwe-center-card:hover::before {
+	opacity: 1;
+}
+
+/* Bordes según estado */
+.fwe-center-card.status-ideal {
+	border-top: 3px solid var(--status-ideal);
+}
+
+.fwe-center-card.status-good {
+	border-top: 3px solid var(--status-good);
+}
+
+.fwe-center-card.status-regular {
+	border-top: 3px solid var(--status-regular);
+}
+
+.fwe-center-card.status-bad {
+	border-top: 3px solid var(--status-bad);
+}
+
+/* ========================================
+   Header del card
+   ======================================== */
+
 .fwe-card-header {
 	display: flex;
 	justify-content: space-between;
 	align-items: flex-start;
-	margin-bottom: 16px;
+	margin-bottom: var(--space-md);
+	gap: var(--space-sm);
 }
 
 .fwe-card-title {
-	font-size: 18px;
+	font-size: 20px;
 	font-weight: 700;
-	color: #1a1a1a;
+	color: var(--text-primary);
 	margin: 0;
 	flex: 1;
+	letter-spacing: -0.01em;
 }
 
 .fwe-card-badge {
-	display: inline-block;
-	padding: 4px 10px;
+	display: inline-flex;
+	align-items: center;
+	padding: 4px 12px;
 	border-radius: 12px;
 	font-size: 11px;
 	font-weight: 700;
 	text-transform: uppercase;
 	letter-spacing: 0.5px;
 	white-space: nowrap;
-	margin-left: 8px;
 }
 
 .fwe-card-badge.status-ideal {
-	background: #d4edda;
-	color: #155724;
+	background: var(--status-ideal-bg);
+	color: var(--status-ideal);
 }
 
 .fwe-card-badge.status-good {
-	background: #d1ecf1;
-	color: #0c5460;
+	background: var(--status-good-bg);
+	color: var(--status-good);
 }
 
 .fwe-card-badge.status-regular {
-	background: #fff3cd;
-	color: #856404;
+	background: var(--status-regular-bg);
+	color: var(--status-regular);
 }
 
 .fwe-card-badge.status-bad {
-	background: #f8d7da;
-	color: #721c24;
+	background: var(--status-bad-bg);
+	color: var(--status-bad);
 }
 
-/* Score grande */
+/* ========================================
+   Score section
+   ======================================== */
+
 .fwe-card-score {
 	text-align: center;
-	margin: 16px 0;
-	padding: 16px;
-	background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
-	border-radius: 8px;
+	margin: var(--space-lg) 0;
+	padding: var(--space-lg);
+	background: var(--bg-gradient-subtle);
+	border-radius: var(--radius-md);
+	position: relative;
+	overflow: hidden;
+}
+
+.fwe-card-score::before {
+	content: '';
+	position: absolute;
+	top: -50%;
+	left: -50%;
+	width: 200%;
+	height: 200%;
+	background: radial-gradient(circle, rgba(102, 126, 234, 0.1) 0%, transparent 70%);
+	animation: pulse 4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+	0%, 100% { transform: scale(1); opacity: 0.3; }
+	50% { transform: scale(1.1); opacity: 0.5; }
 }
 
 .fwe-score-number {
-	font-size: 48px;
+	font-size: 56px;
 	font-weight: 900;
-	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	background: var(--bg-gradient);
 	-webkit-background-clip: text;
 	-webkit-text-fill-color: transparent;
 	background-clip: text;
 	line-height: 1;
 	margin: 0;
+	position: relative;
+	z-index: 1;
+	letter-spacing: -0.03em;
 }
 
 .fwe-score-label {
-	font-size: 12px;
-	color: #666;
-	margin-top: 4px;
+	font-size: 11px;
+	color: var(--text-secondary);
+	margin-top: var(--space-xs);
 	text-transform: uppercase;
 	letter-spacing: 1px;
+	font-weight: 600;
+	position: relative;
+	z-index: 1;
 }
+
+/* ========================================
+   Datos meteorológicos
+   ======================================== */
 
 .fwe-card-data {
 	display: grid;
 	grid-template-columns: repeat(2, 1fr);
-	gap: 12px;
-	margin-bottom: 16px;
+	gap: var(--space-sm);
+	margin-bottom: var(--space-md);
 }
 
-/* Si tiene muchos datos, mostrar en 3 columnas */
 .fwe-card-data.has-many-items {
 	grid-template-columns: repeat(3, 1fr);
-}
-
-@media (max-width: 480px) {
-	.fwe-card-data.has-many-items {
-		grid-template-columns: repeat(2, 1fr);
-	}
 }
 
 .fwe-data-item {
 	display: flex;
 	flex-direction: column;
-	padding: 10px;
-	background: #f8f9fa;
-	border-radius: 6px;
-	text-align: center;
+	align-items: center;
+	padding: var(--space-sm);
+	background: rgba(0, 0, 0, 0.02);
+	border-radius: var(--radius-sm);
+	transition: all 0.2s ease;
+}
+
+.fwe-data-item:hover {
+	background: rgba(102, 126, 234, 0.06);
+	transform: scale(1.02);
 }
 
 .fwe-data-icon {
-	font-size: 20px;
-	margin-bottom: 4px;
+	font-size: 24px;
+	margin-bottom: 6px;
+	filter: grayscale(0.3);
 }
 
 .fwe-data-value {
-	font-size: 16px;
+	font-size: 18px;
 	font-weight: 700;
-	color: #1a1a1a;
+	color: var(--text-primary);
 	margin-bottom: 2px;
+	letter-spacing: -0.01em;
 }
 
 .fwe-data-label {
-	font-size: 11px;
-	color: #666;
+	font-size: 10px;
+	color: var(--text-secondary);
 	text-transform: uppercase;
 	letter-spacing: 0.5px;
+	font-weight: 600;
 }
 
-/* Footer del card */
+/* ========================================
+   Footer del card
+   ======================================== */
+
 .fwe-card-footer {
-	border-top: 1px solid #e9ecef;
-	padding-top: 12px;
-	font-size: 12px;
-	color: #999;
-	text-align: center;
+	border-top: 1px solid rgba(0, 0, 0, 0.06);
+	padding-top: var(--space-sm);
+	margin-top: var(--space-md);
 }
 
 .fwe-location {
 	display: flex;
 	align-items: center;
 	justify-content: center;
-	gap: 4px;
-}
-
-/* Timestamp */
-.fwe-compare-timestamp {
-	text-align: center;
+	gap: 6px;
 	font-size: 12px;
-	color: #999;
-	margin-top: 20px;
-	padding: 12px;
-	background: #f8f9fa;
-	border-radius: 6px;
-}
-
-/* Responsive */
-@media (max-width: 768px) {
-	.fwe-compare-grid {
-		grid-template-columns: 1fr;
-	}
-}
-
-@media (min-width: 769px) and (max-width: 1024px) {
-	.fwe-compare-grid {
-		grid-template-columns: repeat(2, 1fr);
-	}
+	color: var(--text-tertiary);
+	font-weight: 500;
 }
 
 /* ========================================
-   FWE Forecast Week - Tabla de forecast
+   Timestamp
+   ======================================== */
+
+.fwe-compare-timestamp {
+	text-align: center;
+	font-size: 12px;
+	color: var(--text-tertiary);
+	margin-top: var(--space-xl);
+	padding: var(--space-md);
+	background: rgba(0, 0, 0, 0.02);
+	border-radius: var(--radius-md);
+	font-weight: 500;
+}
+
+/* ========================================
+   Forecast Week
    ======================================== */
 
 .fwe-forecast-wrapper {
-	margin: 30px 0;
-	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	max-width: 900px;
+	margin: 0 auto;
 }
 
 .fwe-forecast-header h3 {
-	font-size: 24px;
-	margin: 0 0 20px 0;
-	color: #1a1a1a;
+	font-size: clamp(24px, 4vw, 32px);
+	font-weight: 800;
+	background: var(--bg-gradient);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	background-clip: text;
+	margin: 0 0 var(--space-xl) 0;
 	text-align: center;
+	letter-spacing: -0.02em;
 }
 
 .fwe-forecast-table-wrapper {
 	overflow-x: auto;
-	background: #fff;
-	border-radius: 12px;
-	box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+	background: var(--bg-secondary);
+	border-radius: var(--radius-lg);
+	box-shadow: var(--shadow-md);
+	border: 1px solid rgba(0, 0, 0, 0.04);
 }
 
 .fwe-forecast-table {
 	width: 100%;
 	border-collapse: collapse;
-	min-width: 500px;
+	min-width: 600px;
 }
 
 .fwe-forecast-table thead {
-	background: #333;
+	background: var(--bg-gradient);
 	color: #fff;
 }
 
 .fwe-forecast-table th {
-	padding: 12px 16px;
+	padding: var(--space-md) var(--space-lg);
 	text-align: center;
-	font-weight: 600;
-	font-size: 14px;
-	border-bottom: 2px solid #ddd;
+	font-weight: 700;
+	font-size: 13px;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
 }
 
 .fwe-forecast-table tbody tr {
-	border-bottom: 1px solid #e9ecef;
+	border-bottom: 1px solid rgba(0, 0, 0, 0.04);
 	transition: background 0.2s ease;
 }
 
 .fwe-forecast-table tbody tr:hover {
-	background: #f8f9fa;
+	background: rgba(102, 126, 234, 0.03);
 }
 
 .fwe-forecast-table tbody tr:last-child {
@@ -283,12 +416,11 @@
 }
 
 .fwe-forecast-table td {
-	padding: 14px 16px;
+	padding: var(--space-md) var(--space-lg);
 	text-align: center;
 	font-size: 14px;
 }
 
-/* Fecha */
 .fwe-forecast-date {
 	text-align: left !important;
 	font-weight: 600;
@@ -296,50 +428,82 @@
 
 .fwe-date-day {
 	font-size: 16px;
-	color: #333;
+	color: var(--text-primary);
 	text-transform: uppercase;
+	font-weight: 700;
+	letter-spacing: 0.5px;
 }
 
 .fwe-date-num {
 	font-size: 12px;
-	color: #666;
+	color: var(--text-secondary);
 	margin-top: 2px;
+	font-weight: 500;
 }
 
-/* Temperatura */
 .fwe-forecast-temp {
 	white-space: nowrap;
 }
 
 .temp-min {
-	color: #17a2b8;
-	font-weight: 600;
+	color: var(--status-good);
+	font-weight: 700;
 }
 
 .temp-separator {
-	color: #999;
+	color: var(--text-tertiary);
 	margin: 0 4px;
 }
 
 .temp-max {
-	color: #dc3545;
-	font-weight: 600;
+	color: var(--status-bad);
+	font-weight: 700;
 }
 
-/* Sin datos */
 .no-data {
-	color: #ccc;
+	color: var(--text-tertiary);
 	font-style: italic;
 }
 
-/* Responsive */
+.fwe-forecast-footer {
+	margin-top: var(--space-lg);
+}
+
+.fwe-forecast-footer p {
+	font-size: 12px;
+	color: var(--text-tertiary);
+	text-align: center;
+	margin: 0;
+	font-weight: 500;
+}
+
+/* ========================================
+   Responsive
+   ======================================== */
+
 @media (max-width: 768px) {
-	.fwe-forecast-table {
-		font-size: 13px;
+	.fwe-compare-grid {
+		grid-template-columns: 1fr;
+		gap: var(--space-md);
+	}
+	
+	.fwe-card-data.has-many-items {
+		grid-template-columns: repeat(2, 1fr);
+	}
+	
+	.fwe-score-number {
+		font-size: 48px;
 	}
 	
 	.fwe-forecast-table th,
 	.fwe-forecast-table td {
-		padding: 10px 8px;
+		padding: var(--space-sm) var(--space-md);
+		font-size: 13px;
+	}
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+	.fwe-compare-grid {
+		grid-template-columns: repeat(2, 1fr);
 	}
 }
