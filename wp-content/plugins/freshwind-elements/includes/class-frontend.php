@@ -342,6 +342,41 @@ public function shortcode_centers_compare( $atts ) {
 							</div>
 							<div class="fwe-data-label">Viento</div>
 						</div>
+						
+					<?php
+					// Datos de snapshot (si existen)
+					$has_snapshot = ! empty( $item['data']['snapshot'] );
+					$snow_min = $has_snapshot ? $item['data']['snapshot']['snow_min_cm'] : null;
+					$snow_max = $has_snapshot ? $item['data']['snapshot']['snow_max_cm'] : null;
+					$km_pistas = $has_snapshot ? $item['data']['snapshot']['km_pistas'] : null;
+					?>
+
+					<?php if ( $snow_min !== null || $snow_max !== null ) : ?>
+						<div class="fwe-data-item">
+							<div class="fwe-data-icon">❄️</div>
+							<div class="fwe-data-value">
+								<?php 
+								if ( $snow_min == $snow_max ) {
+									echo (int) $snow_min . ' cm';
+								} else {
+									echo (int) $snow_min . '-' . (int) $snow_max . ' cm';
+								}
+								?>
+							</div>
+							<div class="fwe-data-label">Nieve</div>
+						</div>
+					<?php endif; ?>
+
+					<?php if ( $km_pistas !== null ) : ?>
+						<div class="fwe-data-item">
+							<div class="fwe-data-icon">⛷️</div>
+							<div class="fwe-data-value">
+								<?php echo round( $km_pistas, 1 ) . ' km'; ?>
+							</div>
+							<div class="fwe-data-label">Pistas</div>
+						</div>
+					<?php endif; ?>
+
 
 					</div>
 

@@ -47,7 +47,7 @@ class FW_Elements_Status {
 
 		// 3. TODO: Obtener snapshot si existe (de fw_center_snapshot)
 		// Por ahora lo dejamos vacío, lo implementamos después
-		$snapshot = null;
+		$snapshot = $this->get_snapshot_for_center( $center_id );
 
 		// 4. Combinar todo en un objeto normalizado
 		$combined = $this->combine_data( $center, $forecast_data, $snapshot );
@@ -93,9 +93,20 @@ class FW_Elements_Status {
 		}
 
 		// TODO: Extraer datos de forecast (daily para HOY)
-		// TODO: Extraer datos de snapshot (si existe)
+		// Extraer datos de snapshot (si existe)
+        if ( $snapshot !== null ) {
+            $combined['snapshot'] = array(
+                'snow_min_cm'  => $snapshot['snow_min_cm'],
+                'snow_max_cm'  => $snapshot['snow_max_cm'],
+                'km_pistas'    => $snapshot['km_pistas'],
+                'desnivel'     => $snapshot['desnivel'],
+                'lifts_total'  => $snapshot['lifts_total'],
+                'snowparks'    => $snapshot['snowparks'],
+                'scraped_at'   => $snapshot['scraped_at'],
+            );
+        }
 
-		return $combined;
+        return $combined;
 	}
 
 	/**
@@ -197,5 +208,43 @@ class FW_Elements_Status {
         } else {
             return 'bad';
         }
+    }
+
+        /**
+     * Obtiene el snapshot (datos scrapeados) de un centro si existe.
+     * 
+     * @param int $center_id
+     * @return array|null
+     */
+    private function get_snapshot_for_center( $center_id ) {
+        global $wpdb;
+        $table = $wpdb->prefix . 'fw_center_snapshot';
+        
+        $row = $wpdb->get_row(
+            $wpdb->prepare(
+                "SELECT * FROM {$table} WHERE center_id = %d LIMIT 1",
+                $center_id
+            ),
+            ARRAY_A
+        );
+        
+        if ( ! $row ) {
+            return null;
+        }
+        
+        // Parsear JSON si existe
+        $data_json = ! empty( $row['data_json'] ) ? json_decode( $row['data_json'], true ) : array();
+        
+        return array(
+            'scraped_at'  => $row['scraped_at'] ?? null,
+            'km_pistas'   => $row['km_pistas'] ?? null,
+            'desnivel'    => $row['desnivel'] ?? null,
+            'lifts_total' => $row['lifts_total'] ?? null,
+            'snowparks'   => $row['snowparks'] ?? null,
+            'snow_min_cm' => $row['snow_min_cm'] ?? null,
+            'snow_max_cm' => $row['snow_max_cm'] ?? null,
+            'phone'       => $row['phone'] ?? null,
+            'raw_data'    => $data_json,
+        );
     }
 }
