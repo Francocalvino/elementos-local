@@ -1,3 +1,4 @@
+// TEST desde Claude Code
 <?php
 if (! defined('ABSPATH')) exit;
 
