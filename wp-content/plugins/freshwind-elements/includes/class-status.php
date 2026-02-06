@@ -23,16 +23,30 @@ class FW_Elements_Status
     }
 
     /**
+     * Cache TTL para status calculado (5 minutos).
+     * El forecast subyacente tiene su propio cache de 10 min.
+     */
+    const STATUS_CACHE_TTL = 300;
+
+    /**
      * Función CORE: devuelve el estado actual de un centro.
-     * 
+     *
      * @param int $center_id ID del centro en fw_centers
      * @return array|WP_Error
      */
+
     public function get_current_status($center_id)
     {
         $center_id = absint($center_id);
         if ($center_id <= 0) {
             return new WP_Error('invalid_center', 'ID de centro inválido.');
+        }
+
+        // Cache del status completo para evitar N+1 en [fwe_compare]
+        $cache_key = 'fwe_status_' . $center_id;
+        $cached = get_transient($cache_key);
+        if (is_array($cached)) {
+            return $cached;
         }
 
         // 1. Obtener datos del centro
@@ -44,12 +58,10 @@ class FW_Elements_Status
         // 2. Obtener forecast completo (de Open-Meteo, cacheado 10 min)
         $forecast_data = $this->forecast->get_forecast_for_center($center);
         if (is_wp_error($forecast_data)) {
-            // Si falla forecast, degradar con elegancia
             $forecast_data = array();
         }
 
-        // 3. TODO: Obtener snapshot si existe (de fw_center_snapshot)
-        // Por ahora lo dejamos vacío, lo implementamos después
+        // 3. Obtener snapshot si existe (de fw_center_snapshot)
         $snapshot = $this->get_snapshot_for_center($center_id);
 
         // 4. Combinar todo en un objeto normalizado
@@ -59,8 +71,8 @@ class FW_Elements_Status
         $score = $this->calculate_score($combined);
         $status_label = $this->get_status_label($score);
 
-        // 6. Devolver objeto final
-        return array(
+        // 6. Construir objeto final
+        $result = array(
             'center_id'    => $center_id,
             'center_name'  => get_the_title($center['post_id'] ?? 0),
             'center_slug'  => $center['source_slug'] ?? '',
@@ -69,6 +81,11 @@ class FW_Elements_Status
             'data'         => $combined,
             'last_updated' => current_time('mysql'),
         );
+
+        // 7. Cachear resultado 5 min
+        set_transient($cache_key, $result, self::STATUS_CACHE_TTL);
+
+        return $result;
     }
 
     /**

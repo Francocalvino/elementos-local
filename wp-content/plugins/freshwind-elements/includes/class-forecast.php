@@ -106,6 +106,15 @@ class FW_Elements_Forecast {
 		return $data;
 	}
 
+	/**
+	 * Comprueba si un centro tiene forecast en cache (transient vigente).
+	 */
+	public function has_cached_forecast( $center_id ) {
+		$cache_key = 'fwe_forecast_' . absint( $center_id );
+		$cached = get_transient( $cache_key );
+		return is_array( $cached );
+	}
+
 	private function persist_daily( $center_id, array $api_data ) {
 		if ( empty($api_data['daily']) || ! is_array($api_data['daily']) ) return;
 
