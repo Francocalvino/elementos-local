@@ -156,6 +156,7 @@ class FW_Elements_Frontend {
           'window.FWE_MAPS = window.FWE_MAPS || {}; window.FWE_MAPS[' . wp_json_encode( $map_id ) . '] = ' . wp_json_encode( array(
             'mapId'       => $map_id,
             'restUrl'     => $rest_url,
+            'restUrlAlt'  => home_url( '?rest_route=/freshwind/v1/centers' ),
             'forecastUrl' => rest_url( 'freshwind/v1/forecast/{slug}' ),
             'filters'     => $filters,
             'zoom'        => $zoom,

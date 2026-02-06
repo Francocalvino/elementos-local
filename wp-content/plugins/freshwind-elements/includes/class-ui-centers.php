@@ -70,11 +70,14 @@ class FW_Elements_UI_Centers {
 
 		$ui_id = 'fwe-centers-ui-' . wp_generate_uuid4();
 
-		// ✅ Config que pasamos al JS
+		// Config que pasamos al JS
+		// restUrlAlt usa ?rest_route= como fallback si /wp-json/ está bloqueado
 		$cfg = array(
 			'uiId'        => $ui_id,
 			'restUrl'     => rest_url( 'freshwind/v1/centers' ),
+			'restUrlAlt'  => home_url( '?rest_route=/freshwind/v1/centers' ),
 			'forecastUrl' => rest_url( 'freshwind/v1/forecast/{slug}' ),
+			'forecastUrlAlt' => home_url( '?rest_route=/freshwind/v1/forecast/{slug}' ),
 			'height'      => $height,
 			'zoom'        => $zoom,
 			'limit'       => $limit,

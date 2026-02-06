@@ -195,21 +195,23 @@
     function forecastUrlForSlug(slug) {
       slug = normalizeStr(slug);
       if (!slug) return "";
-
-      // 1) usar lo que viene desde PHP (mejor opción)
       if (cfg.forecastUrl && typeof cfg.forecastUrl === "string") {
         return cfg.forecastUrl.replace("{slug}", encodeURIComponent(slug));
       }
-
-      // 2) fallback robusto
       try {
-        const u = new URL(cfg.restUrl, window.location.href);
+        var u = new URL(cfg.restUrl, window.location.href);
         u.pathname = u.pathname.replace(/\/centers\/?$/, "/forecast/" + encodeURIComponent(slug));
         u.search = "";
         return u.toString();
       } catch (e) {
         return window.location.origin + "/wp-json/freshwind/v1/forecast/" + encodeURIComponent(slug);
       }
+    }
+
+    function forecastUrlAltForSlug(slug) {
+      slug = normalizeStr(slug);
+      if (!slug || !cfg.forecastUrlAlt) return null;
+      return cfg.forecastUrlAlt.replace("{slug}", encodeURIComponent(slug));
     }
 
     function wmoLabel(code) {
@@ -704,20 +706,18 @@
       slug = normalizeStr(slug);
       if (!slug) throw new Error("Missing slug");
 
-      const cached = getCachedForecast(slug);
+      var cached = getCachedForecast(slug);
       if (cached) return cached;
 
       if (forecastInFlight.has(slug)) {
         return forecastInFlight.get(slug);
       }
 
-      const p = (async () => {
-        // NOTA: no añadimos v=Date.now() porque rompe tu cache TTL
-        const url = forecastUrlForSlug(slug) + "?" + qs({ force: 0 });
-        const r = await fetch(url, { credentials: "same-origin" });
-        const text = await r.text();
-        if (!r.ok) throw new Error(`HTTP ${r.status} ${r.statusText} :: ${text.slice(0, 200)}`);
-        const json = JSON.parse(text);
+      var p = (async () => {
+        var url = forecastUrlForSlug(slug) + "?" + qs({ force: 0 });
+        var urlAlt = forecastUrlAltForSlug(slug);
+        if (urlAlt) urlAlt = urlAlt + "&" + qs({ force: 0 });
+        var json = await fetchJSON(url, urlAlt);
         setCachedForecast(slug, json);
         return json;
       })();
@@ -1045,29 +1045,45 @@
       }
     }
 
+    // ---- Fetch JSON with automatic fallback URL (?rest_route=)
+    async function fetchJSON(primaryUrl, fallbackUrl) {
+      async function tryFetch(url) {
+        var r = await fetch(url, { credentials: "same-origin" });
+        var text = await r.text();
+        if (!r.ok) throw new Error("HTTP " + r.status + " " + r.statusText + " :: " + text.slice(0, 200));
+        return JSON.parse(text);
+      }
+      try {
+        return await tryFetch(primaryUrl);
+      } catch (err) {
+        if (fallbackUrl && fallbackUrl !== primaryUrl) {
+          console.warn("FWE: primary REST URL failed, trying fallback:", err.message);
+          return await tryFetch(fallbackUrl);
+        }
+        throw err;
+      }
+    }
+
     // ---- FETCH centers
     async function fetchCenters() {
       setText(root, ".fwe-ui-status", "Cargando...");
       setText(root, ".fwe-ui-count", "");
 
-      const params = {
+      var params = {
         q: normalizeStr(qInput.value),
         country: normalizeStr(countrySel.value),
         region: normalizeStr(regionSel.value),
         limit: cfg.limit || 200,
         offset: 0,
-        v: Date.now(),
       };
 
-      const url = cfg.restUrl + "?" + qs(params);
+      var qStr = qs(params);
+      var url = cfg.restUrl + "?" + qStr;
+      var urlAlt = cfg.restUrlAlt ? cfg.restUrlAlt + "&" + qStr : null;
 
       try {
-        const r = await fetch(url, { credentials: "same-origin" });
-        const text = await r.text();
-        if (!r.ok) throw new Error(`HTTP ${r.status} ${r.statusText} :: ${text.slice(0, 200)}`);
-
-        const json = JSON.parse(text);
-        const items = json && Array.isArray(json.data) ? json.data : [];
+        var json = await fetchJSON(url, urlAlt);
+        var items = json && Array.isArray(json.data) ? json.data : [];
 
         setText(root, ".fwe-ui-status", "");
         setText(root, ".fwe-ui-count", items.length ? `${items.length} centros` : "0 centros");
@@ -1119,7 +1135,7 @@
         setTimeout(() => map.invalidateSize(true), 50);
       } catch (e) {
         console.error("FWE Centers UI fetch error:", e);
-        setText(root, ".fwe-ui-status", "Error cargando centros.");
+        setText(root, ".fwe-ui-status", "Error cargando centros: " + (e.message || e));
         setText(root, ".fwe-ui-count", "");
         renderMarkers([]);
         listWrap.innerHTML = '<div class="fwe-ui-empty">No hay centros para mostrar.</div>';

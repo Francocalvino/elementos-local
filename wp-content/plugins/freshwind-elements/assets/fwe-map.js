@@ -18,10 +18,25 @@
 
     setStatus(cfg.mapId, "Cargando centros...");
 
-    const url = cfg.restUrl + "?" + qs(cfg.filters);
+    var url = cfg.restUrl + "?" + qs(cfg.filters);
+    var urlAlt = cfg.restUrlAlt ? cfg.restUrlAlt + "&" + qs(cfg.filters) : null;
 
-    fetch(url, { credentials: "same-origin" })
-      .then((r) => r.json())
+    function tryFetch(fetchUrl) {
+      return fetch(fetchUrl, { credentials: "same-origin" })
+        .then(function(r) {
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          return r.json();
+        });
+    }
+
+    tryFetch(url)
+      .catch(function(err) {
+        if (urlAlt && urlAlt !== url) {
+          console.warn("FWE Map: primary URL failed, trying fallback:", err.message);
+          return tryFetch(urlAlt);
+        }
+        throw err;
+      })
       .then((json) => {
         const data = json && json.data ? json.data : [];
         if (!Array.isArray(data) || data.length === 0) {
@@ -87,8 +102,8 @@
 
       })
       .catch((e) => {
-        setStatus(cfg.mapId, "Error cargando centros.");
-        // console.error(e);
+        console.error("FWE Map fetch error:", e);
+        setStatus(cfg.mapId, "Error cargando centros: " + (e.message || e));
       });
   }
 
